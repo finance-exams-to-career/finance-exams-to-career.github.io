@@ -1,50 +1,51 @@
-# Site settings~~itle: "Finance: Exams to Career"
-description: >-
-  Practical~~nsights on professional~~inance exams, self-study,
-  case ~~udy preparation~~marking experience and building a~~areer~~n finance.
+title: "Finance: Exams to Career"
+description: "Practical insights on professional finance exams, self-study, case study preparation, marking experience and building a career in finance."
 baseurl: ""
-url:~~https://study-support-cima.github.io"
+url: "https://study-support-cima.github.io"
 
-# Build settings
-markdown: kr~~down
+markdown: kramdown
 theme: minima
-plugins~~  - jekyll-feed
-  -~~ekyll-seo-tag
-remote_theme:~~ages-themes/primer
 
-# Collections~~ollections~~  projects:
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+remote_theme: pages-themes/primer
+
+collections:
+  projects:
     output: true
     permalink: /projects/:path/
 
-# Def~~lt front~~atter settings
 defaults:
-  -
-    scope:
+  - scope:
       path: ""
-      typ~~~~posts"
+      type: "posts"
     values:
-      layout: ~~~st"
-      author: "Radha Srir~~"
-  -
-    scope:
-      path:~~"
+      layout: "post"
+      author: "Radha Sriram"
+
+  - scope:
+      path: ""
       type: "pages"
-    values:~~     layout: "page"
-  -
-    scope~~      path: ""
-      type: "proje~~s~~    values:
-      layout: "projec~~
+    values:
+      layout: "page"
+
+  - scope:
+      path: ""
+      type: "projects"
+    values:
+      layout: "project"
 
 sass:
   sass_dir: _sass
   style: compressed
 
-# Exclude from ~~ocessing
 exclude:
   - Gemfile
-  - Gem~~le.lock
+  - Gemfile.lock
   - node_modules
-  -~~endor
+  - vendor
   - .sass-cache
-  -~~jekyll-cache
-  - .DS_~~ore
+  - .jekyll-cache
+  - .DS_Store
