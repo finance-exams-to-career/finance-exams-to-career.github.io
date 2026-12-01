@@ -388,31 +388,27 @@ permalink: /about/
 </section>
 
 
-  <section class="next-chapter">
+ <section class="next-chapter">
 
-    <p class="section-eyebrow">THE NEXT CHAPTER</p>
+  <p class="section-eyebrow">THE NEXT CHAPTER</p>
 
-    <h2>What Happened After CIMA?</h2>
+  <h2>What Happened After CIMA?</h2>
 
-    <p>
-      Completing the exams was an important milestone, but it wasn't the end
-      of the journey.
-    </p>
+  <p>
+    As I approached my final CIMA exam, I was still only 21 and beginning
+    to think seriously about what should come next.
+  </p>
 
-    <p>
-      The next question was a very different one:
-    </p>
+  <p class="next-question">
+    Having skipped the traditional university route, could CIMA now open
+    the door to university in a completely different way?
+  </p>
 
-    <p class="next-question">
-      What happens when you take everything you've studied and start building
-      a career in finance?
-    </p>
+  <a href="/university-journey/" class="chapter-button">
+    Continue My Journey →
+  </a>
 
-    <p class="coming-soon">
-      The next part of my journey is coming soon.
-    </p>
-
-  </section>
+</section>
 
 </div>
 
