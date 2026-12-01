@@ -14,7 +14,7 @@ title: Home
     </p>
 
     <p class="hero-intro">
-     What I know about professional exams didn't come only from sitting them. It also came from eventually marking mock exams.
+     What I know about professional exams didn't come only from sitting them. It also came from eventually marking mock exams!
     My journey started with CIMA straight after school, much of it through self-study, before taking me into a career in finance and FP&A. Today, alongside my finance career, I mark CIMA case study and ACCA SBL mock exams.
     </p>
 
