@@ -358,13 +358,15 @@ h3 {
 }
 
 .button-secondary {
-  background-color: transparent;
-  border: 1px solid rgba(255, 255, 255, 0.7);
+  background-color: #ffffff;
+  color: #20384d;
+  border: 2px solid #ffffff;
 }
 
 .button-secondary:hover {
-  background-color: white;
-  color: #172635;
+  background-color: #eaf6fb;
+  color: #155e63;
+  border-color: #eaf6fb;
 }
 
 
