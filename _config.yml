@@ -1,60 +1,50 @@
-# Site settings
-title: My Personal Website
-email: your.email@example.com
-description: >- 
-  A personal website showcasing my portfolio, projects, 
-  and blog posts - built with Jekyll and GitHub Pages.
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol, e.g. http://example.com
-twitter_username: yourusername
-github_username:  yourusername
+# Site settings~~itle: "Finance: Exams to Career"
+description: >-
+  Practical~~nsights on professional~~inance exams, self-study,
+  case ~~udy preparation~~marking experience and building a~~areer~~n finance.
+baseurl: ""
+url:~~https://study-support-cima.github.io"
 
 # Build settings
-markdown: kramdown
+markdown: kr~~down
 theme: minima
-plugins:
-  - jekyll-feed
-  - jekyll-seo-tag
-remote_theme: pages-themes/primer
+plugins~~  - jekyll-feed
+  -~~ekyll-seo-tag
+remote_theme:~~ages-themes/primer
 
-# Collections
-collections:
-  projects:
+# Collections~~ollections~~  projects:
     output: true
     permalink: /projects/:path/
 
-# Default front matter settings
+# Def~~lt front~~atter settings
 defaults:
   -
     scope:
       path: ""
-      type: "posts"
+      typ~~~~posts"
     values:
-      layout: "post"
-      author: "Your Name"
+      layout: ~~~st"
+      author: "Radha Srir~~"
   -
     scope:
-      path: ""
+      path:~~"
       type: "pages"
-    values:
-      layout: "page"
+    values:~~     layout: "page"
   -
-    scope:
-      path: ""
-      type: "projects"
-    values:
-      layout: "project"
+    scope~~      path: ""
+      type: "proje~~s~~    values:
+      layout: "projec~~
 
 sass:
   sass_dir: _sass
   style: compressed
 
-# Exclude from processing
+# Exclude from ~~ocessing
 exclude:
   - Gemfile
-  - Gemfile.lock
+  - Gem~~le.lock
   - node_modules
-  - vendor
+  -~~endor
   - .sass-cache
-  - .jekyll-cache
-  - .DS_Store
+  -~~jekyll-cache
+  - .DS_~~ore
