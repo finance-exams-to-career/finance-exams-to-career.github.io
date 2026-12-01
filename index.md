@@ -46,7 +46,7 @@ title: Home
 
 <section class="intro-section">
 
-  <h2>Welcome</h2>
+  <h2>What You'll Find Here</h2>
 
   <p>
     Professional exams are only one part of building a career in finance.
