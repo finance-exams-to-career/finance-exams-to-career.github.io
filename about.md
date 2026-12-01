@@ -325,37 +325,67 @@ permalink: /about/
 
   <section class="journey-section">
 
-    <h2>Success Didn't Make Me Less Nervous</h2>
+   <section class="journey-section">
+
+  <h2>When the Mocks and the Final Results Told Different Stories</h2>
+
+  <p>
+    Doing well in previous exams didn't automatically make me confident about
+    the next one. Two exams in particular taught me not to treat a difficult
+    mock result as a prediction of what would happen in the real exam.
+  </p>
+
+  <p>
+    The <strong>Operational Case Study</strong> was my first experience of a
+    CIMA case study exam, and I found the format daunting. I had struggled
+    with mock exams during my preparation, and failing some of them left me
+    questioning whether I was ready for the real exam.
+  </p>
+
+  <p>
+    The final result was very different from what I had feared:
+    <strong>I achieved India Rank 2 in the Operational Case Study.</strong>
+  </p>
+
+  <p>
+    I had a similar experience later with
+    <strong>P2, Advanced Management Accounting</strong>. It was one of the
+    subjects I felt most nervous about, and again my mock performance affected
+    my confidence. Yet I eventually achieved
+    <strong>India Rank 1 in the actual exam.</strong>
+  </p>
+
+  <div class="lesson-box">
+
+    <p class="lesson-label">WHAT THOSE EXPERIENCES TAUGHT ME</p>
 
     <p>
-      P2, Advanced Management Accounting, is probably my best example. It was
-      one of the exams I felt most nervous about, yet I eventually achieved
-      <strong>India Rank 1</strong>.
+      A poor mock result can be uncomfortable, particularly when the real exam
+      is getting closer. But a mock is part of the preparation process,
+      <strong>not a prediction of the final outcome.</strong>
     </p>
 
     <p>
-      That experience stayed with me. Feeling uncertain before an exam isn't
-      necessarily a reflection of how prepared you are.
+      The important question isn't simply whether you passed or failed the
+      mock. It is what the mock showed you: where your knowledge was weak,
+      where your technique broke down, where you lost time and what you could
+      still improve before exam day.
     </p>
 
-    <p>
-      Previous success didn't make every new subject easy, and I certainly
-      didn't go into each exam expecting another rank.
-    </p>
+  </div>
 
-    <p>
-      Every exam still needed preparation. Every unfamiliar topic still
-      needed understanding. Every case study brought a new challenge.
-    </p>
+  <p>
+    That perspective feels even more relevant to me now that I provide
+    marking and feedback on mock exams. I know from my own experience how easy
+    it is to look at a disappointing mock result and lose confidence.
+  </p>
 
-    <p>
-      Perhaps that's one reason I now enjoy seeing professional exams from
-      the other side, providing marking and feedback on mock answers and
-      understanding some of the same uncertainties I experienced as a
-      student.
-    </p>
+  <p>
+    Sometimes, the most useful mock is the one that exposes your weaknesses
+    while you still have time to do something about them.
+  </p>
 
-  </section>
+</section>
 
 
   <section class="next-chapter">
