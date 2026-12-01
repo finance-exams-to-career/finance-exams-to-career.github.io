@@ -31,7 +31,7 @@ title: Home
 
     <div class="author-line">
       <strong>Radhalakshmi Sriram, ACMA, CGMA</strong>
-      <span>FP&A Professional • CIMA Case Study & ACCA SBL Mock Exam Marker</span>
+      <span>FP&A Professional • CIMA & ACCA Mock Exam Marker</span>
     </div>
 
     <div class="hero-buttons">
