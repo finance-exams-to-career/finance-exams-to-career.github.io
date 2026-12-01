@@ -14,7 +14,7 @@ title: Home
 
     <p class="hero-opening">
       What I know about professional exams didn't come only from sitting them.
-      It also came from eventually marking mock exams!
+      It also came from eventually marking mock exams.
     </p>
 
     <p class="hero-intro">
@@ -37,7 +37,7 @@ title: Home
 
     <div class="hero-buttons">
       <a href="/about" class="button">Read My Journey</a>
-      <a href="/blog" class="button button-secondary">Explore Insights</a>
+      <a href="#explore" class="button button-secondary">Explore Insights</a>
     </div>
 
   </div>
@@ -64,7 +64,7 @@ title: Home
 </section>
 
 
-<section class="featured-section">
+<section class="content-section featured-section" id="explore">
 
   <h2>Explore</h2>
 
@@ -117,7 +117,7 @@ title: Home
 </section>
 
 
-<section class="latest-posts">
+<section class="content-section latest-posts">
 
   <p class="section-label">FROM THE BLOG</p>
 
@@ -160,7 +160,7 @@ title: Home
 </section>
 
 
-<section class="why-section">
+<section class="content-section why-section">
 
   <div class="why-content">
 
@@ -210,7 +210,7 @@ title: Home
 <style>
 
 /* ========================================
-   OVERALL SITE
+   GLOBAL
 ======================================== */
 
 body {
@@ -219,8 +219,6 @@ body {
   font-size: 16px;
   line-height: 1.7;
 }
-
-/* Wider site on large desktop screens */
 
 .container,
 .wrapper {
@@ -231,13 +229,9 @@ body {
   box-sizing: border-box;
 }
 
-/* Darker navigation header */
-
 .site-header {
   background-color: #172635 !important;
 }
-
-/* Reduce space between header and hero */
 
 main,
 .page-content {
@@ -254,12 +248,24 @@ h3 {
 
 
 /* ========================================
+   CONSISTENT CONTENT GRID
+======================================== */
+
+.content-section {
+  width: calc(100% - 80px);
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+/* ========================================
    HERO
 ======================================== */
 
 .hero {
   text-align: center;
-  padding: 80px 30px;
+  padding: 80px 40px;
   background: linear-gradient(
     135deg,
     #20384d 0%,
@@ -267,7 +273,7 @@ h3 {
     #155e63 100%
   );
   color: white;
-  margin-bottom: 55px;
+  margin-bottom: 70px;
 }
 
 .hero-content {
@@ -276,7 +282,6 @@ h3 {
 }
 
 .hero-label {
-  font-family: Arial, Helvetica, sans-serif;
   text-transform: uppercase;
   letter-spacing: 2.2px;
   font-size: 0.82rem !important;
@@ -286,9 +291,7 @@ h3 {
 }
 
 .hero h1 {
-  font-family: Georgia, "Times New Roman", serif;
   font-size: 3.3rem;
-  font-weight: 600;
   line-height: 1.15;
   letter-spacing: -0.025em;
   margin-bottom: 28px;
@@ -296,7 +299,7 @@ h3 {
 
 .hero-opening {
   max-width: 760px;
-  margin: 0 auto 18px;
+  margin: 0 auto 20px;
   font-size: 1.2rem;
   line-height: 1.7;
   color: #ffffff;
@@ -304,7 +307,6 @@ h3 {
 }
 
 .hero-intro {
-  font-family: Arial, Helvetica, sans-serif;
   font-size: 1.05rem;
   line-height: 1.75;
   max-width: 760px !important;
@@ -318,7 +320,7 @@ h3 {
 ======================================== */
 
 .author-line {
-  margin: 28px auto 0;
+  margin: 30px auto 0;
   padding-top: 22px;
   max-width: 600px;
   border-top: 1px solid rgba(255, 255, 255, 0.22);
@@ -352,7 +354,6 @@ h3 {
 
 .button {
   display: inline-block;
-  font-family: Arial, Helvetica, sans-serif;
   background-color: #3498db;
   color: white;
   padding: 12px 25px;
@@ -381,54 +382,52 @@ h3 {
 
 
 /* ========================================
-   INTRODUCTION
+   WELCOME
 ======================================== */
 
 .intro-section {
   max-width: 850px;
-  margin: 0 auto 70px;
+  width: calc(100% - 80px);
+  margin: 0 auto 80px;
   text-align: center;
 }
 
 .intro-section h2 {
   color: #20384d;
-  font-size: 2.15rem;
-  margin-bottom: 22px;
+  font-size: 2.25rem;
+  margin: 0 0 24px;
 }
 
 .intro-section p {
   line-height: 1.8;
   font-size: 1.05rem;
   color: #394957;
+  margin: 0 0 18px;
 }
 
 
 /* ========================================
-   EXPLORE CARDS
+   EXPLORE
 ======================================== */
 
 .featured-section {
-  margin-bottom: 75px;
+  margin-bottom: 90px;
 }
 
 .featured-section > h2 {
   color: #20384d;
-  font-size: 2.15rem;
-  margin-bottom: 30px;
+  font-size: 2.25rem;
+  margin: 0 0 32px;
 }
-
-/* Two cards rather than the old three-column layout */
 
 .featured-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 30px;
-  max-width: 1000px;
-  margin: 0 auto;
 }
 
 .featured-item {
-  background: white;
+  background: #ffffff;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
   border-radius: 7px;
   overflow: hidden;
@@ -442,7 +441,7 @@ h3 {
 }
 
 .card-content {
-  padding: 30px 25px;
+  padding: 32px 30px;
 }
 
 .card-label {
@@ -469,7 +468,7 @@ h3 {
 
 .read-more {
   display: inline-block;
-  color: #2980b9;
+  color: #1769aa;
   text-decoration: none;
   font-weight: 600;
 }
@@ -480,11 +479,11 @@ h3 {
 
 
 /* ========================================
-   LATEST POSTS
+   LATEST INSIGHTS
 ======================================== */
 
 .latest-posts {
-  margin-bottom: 75px;
+  margin-bottom: 90px;
 }
 
 .section-label {
@@ -493,33 +492,32 @@ h3 {
   font-size: 0.77rem;
   font-weight: 700;
   color: #2980b9;
-  margin-bottom: 6px;
+  margin: 0 0 6px;
 }
 
 .latest-posts h2 {
   color: #20384d;
-  font-size: 2.15rem;
-  margin-top: 0;
+  font-size: 2.25rem;
+  margin: 0 0 30px;
 }
 
 .post-list {
   list-style: none;
   padding: 0;
-  margin: 25px 0 30px;
+  margin: 0 0 30px;
 }
 
 .post-item {
-  background: white;
-  padding: 27px;
-  margin-bottom: 18px;
+  background: #ffffff;
+  padding: 28px 30px;
+  margin-bottom: 22px;
   border-radius: 6px;
   border-left: 4px solid #3498db;
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
 }
 
 .post-title {
-  margin-top: 0;
-  margin-bottom: 5px;
+  margin: 0 0 5px;
 }
 
 .post-title a {
@@ -548,27 +546,29 @@ h3 {
 ======================================== */
 
 .why-section {
-  background-color: #f4f7f9;
-  padding: 55px 40px;
-  margin-bottom: 45px;
-  border-radius: 7px;
+  background-color: #f1f5f7;
+  padding: 60px 50px;
+  margin-bottom: 55px;
+  border-radius: 8px;
+  box-sizing: border-box;
 }
 
 .why-content {
-  max-width: 800px;
+  max-width: 850px;
   margin: 0 auto;
 }
 
 .why-section h2 {
   color: #20384d;
-  font-size: 2.15rem;
-  margin-top: 5px;
-  margin-bottom: 22px;
+  font-size: 2.25rem;
+  line-height: 1.35;
+  margin: 8px 0 25px;
 }
 
 .why-section p {
   line-height: 1.8;
   color: #394957;
+  margin-bottom: 18px;
 }
 
 
@@ -577,11 +577,13 @@ h3 {
 ======================================== */
 
 .disclaimer-section {
-  max-width: 850px;
-  margin: 0 auto 50px;
-  padding: 20px 25px;
+  max-width: 1000px;
+  width: calc(100% - 80px);
+  box-sizing: border-box;
+  margin: 0 auto 60px;
+  padding: 22px 25px;
   background-color: #f8f9fa;
-  border-left: 3px solid #aab7c4;
+  border-left: 3px solid #9fb6c8;
   color: #5a6670;
   font-size: 0.9rem;
   line-height: 1.65;
@@ -599,9 +601,14 @@ h3 {
     width: calc(100% - 40px) !important;
   }
 
+  .content-section,
+  .intro-section,
+  .disclaimer-section {
+    width: calc(100% - 40px);
+  }
+
   .featured-grid {
     grid-template-columns: 1fr;
-    max-width: 650px;
   }
 
 }
@@ -616,6 +623,12 @@ h3 {
   .container,
   .wrapper {
     width: calc(100% - 24px) !important;
+  }
+
+  .content-section,
+  .intro-section,
+  .disclaimer-section {
+    width: calc(100% - 24px);
   }
 
   .hero {
@@ -638,12 +651,15 @@ h3 {
     font-size: 0.82rem;
   }
 
-  .intro-section {
-    padding: 0 15px;
+  .featured-section > h2,
+  .latest-posts h2,
+  .why-section h2,
+  .intro-section h2 {
+    font-size: 1.9rem;
   }
 
   .why-section {
-    padding: 35px 25px;
+    padding: 40px 25px;
   }
 
 }
