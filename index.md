@@ -18,13 +18,16 @@ title: Home
     </p>
 
     <p class="hero-intro">
-My journey started with CIMA straight after school, much of it through self-study, before taking me into a career in finance and FP&A. Today, alongside my finance career, I mark and provide feedback across CIMA case study levels and on ACCA SBL mock exam.
+      My journey started with CIMA straight after school, much of it through
+      self-study, before taking me into a career in finance and FP&A. Today,
+      alongside my finance career, I mark and provide feedback across CIMA
+      case study levels and on ACCA SBL mock exams.
     </p>
 
     <p class="hero-intro">
-      Here I share what I learned as a student, what I now notice from the other
-      side of the marking process, and what I've learned while building a career
-      in finance.
+      Here I share what I learned as a student, what I now notice from the
+      other side of the marking process, and what I've learned while building
+      a career in finance.
     </p>
 
     <div class="author-line">
@@ -53,9 +56,9 @@ My journey started with CIMA straight after school, much of it through self-stud
   </p>
 
   <p>
-    This website brings together my experiences as a CIMA student,
-    qualified accountant, FP&A professional and mock exam marker. My aim is to
-    share practical lessons from each stage of that journey.
+    This website brings together my experiences as a CIMA student, qualified
+    accountant, FP&A professional and mock exam marker. My aim is to share
+    practical lessons from each stage of that journey.
   </p>
 
 </section>
@@ -67,7 +70,6 @@ My journey started with CIMA straight after school, much of it through self-stud
 
   <div class="featured-grid">
 
-  
     <div class="featured-item">
       <div class="card-content">
 
@@ -76,9 +78,10 @@ My journey started with CIMA straight after school, much of it through self-stud
         <h3>Mock Exam Insights</h3>
 
         <p>
-          Practical observations from marking CIMA case study and ACCA SBL mock
-          exams, including common weaknesses, application to the scenario,
-          answer structure and communicating your points effectively.
+          Practical observations from marking and providing feedback across
+          CIMA case study levels and ACCA SBL mock exams, including common
+          weaknesses, application to the scenario, answer structure and
+          communicating your points effectively.
         </p>
 
         <a href="/blog" class="read-more">
@@ -195,10 +198,10 @@ My journey started with CIMA straight after school, much of it through self-stud
 
   <p>
     <strong>A quick note:</strong>
-    The views and exam insights shared on this website are based on my personal
-    experiences and observations from marking mock exams. They are not official
-    guidance from CIMA, ACCA, my employers or any other professional body or
-    organisation.
+    The views and exam insights shared on this website are based on my
+    personal experiences and observations from marking mock exams. They are
+    not official guidance from CIMA, ACCA, my employers or any other
+    professional body or organisation.
   </p>
 
 </section>
@@ -217,18 +220,25 @@ body {
   line-height: 1.7;
 }
 
-/*
-  Give the navigation/header a noticeably
-  darker colour than the hero.
-*/
+/* Wider site on large desktop screens */
+
+.container,
+.wrapper {
+  max-width: 1400px !important;
+  width: calc(100% - 80px) !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  box-sizing: border-box;
+}
+
+/* Darker navigation header */
+
 .site-header {
   background-color: #172635 !important;
 }
 
-/*
-  Reduce the large white space visible
-  between the header and homepage hero.
-*/
+/* Reduce space between header and hero */
+
 main,
 .page-content {
   padding-top: 20px !important;
@@ -407,10 +417,14 @@ h3 {
   margin-bottom: 30px;
 }
 
+/* Two cards rather than the old three-column layout */
+
 .featured-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
 }
 
 .featured-item {
@@ -575,18 +589,34 @@ h3 {
 
 
 /* ========================================
-   MOBILE
+   TABLET
 ======================================== */
 
 @media (max-width: 900px) {
 
+  .container,
+  .wrapper {
+    width: calc(100% - 40px) !important;
+  }
+
   .featured-grid {
     grid-template-columns: 1fr;
+    max-width: 650px;
   }
 
 }
 
+
+/* ========================================
+   MOBILE
+======================================== */
+
 @media (max-width: 768px) {
+
+  .container,
+  .wrapper {
+    width: calc(100% - 24px) !important;
+  }
 
   .hero {
     padding: 55px 20px;
