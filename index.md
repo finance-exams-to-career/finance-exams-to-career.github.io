@@ -229,10 +229,6 @@ body {
   box-sizing: border-box;
 }
 
-.site-header {
-  background-color: #172635 !important;
-}
-
 main,
 .page-content {
   padding-top: 20px !important;
@@ -244,6 +240,57 @@ h3 {
   font-family: Georgia, "Times New Roman", serif;
   font-weight: 600;
   letter-spacing: -0.02em;
+}
+
+
+/* ========================================
+   SITE HEADER
+======================================== */
+
+.site-header {
+  background-color: #172635 !important;
+}
+
+/* Make website name look like a brand,
+   rather than an ordinary hyperlink */
+
+.site-header .site-title,
+.site-header .site-title:link,
+.site-header .site-title:visited,
+.site-header .site-title:hover,
+.site-header .site-title:active {
+  color: #ffffff !important;
+  text-decoration: none !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
+  background-image: none !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: 1.7rem !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.02em !important;
+}
+
+/* Subtle colour change only when hovering */
+
+.site-header .site-title:hover {
+  color: #68c5ff !important;
+}
+
+/* Navigation links */
+
+.site-header .site-nav a,
+.site-header .site-nav a:link,
+.site-header .site-nav a:visited {
+  color: #ffffff !important;
+  text-decoration: none !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
+  font-weight: 600;
+}
+
+.site-header .site-nav a:hover {
+  color: #68c5ff !important;
+  text-decoration: none !important;
 }
 
 
@@ -629,6 +676,12 @@ h3 {
   .intro-section,
   .disclaimer-section {
     width: calc(100% - 24px);
+  }
+
+  .site-header .site-title,
+  .site-header .site-title:link,
+  .site-header .site-title:visited {
+    font-size: 1.35rem !important;
   }
 
   .hero {
