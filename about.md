@@ -1,57 +1,570 @@
 ---
 layout: page
-title: About Me
+title: My Journey
 permalink: /about/
 ---
 
-## Hello, I'm Radha.
+<div class="journey-hero">
+  <p class="journey-label">MY CIMA JOURNEY</p>
 
-![Profile Photo](/assets/images/profile.jpg)
+  <h1>Choosing a Different Route</h1>
 
-Welcome to my personal website! I'm a qualified management accountant based in the UK. I created this site to share my work, thoughts, and interests with the world.
+  <p class="journey-lead">
+    From starting CIMA at 18 to completing the qualification through
+    self-study, my journey did not follow the traditional university route.
+  </p>
+</div>
 
-### My Background
 
-I have 5 years of experience in [your industry/field]. My journey began when [brief story about how you got started]. Since then, I've worked on [types of projects or with types of organizations].
+<div class="journey-container">
 
-Some of my key skills include:
+  <section class="journey-section">
 
-- Skill 1
-- Skill 2
-- Skill 3
-- Skill 4
+    <h2>How My CIMA Journey Began</h2>
 
-### Education
+    <p>
+      When I finished high school in New Delhi, I had good grades and a realistic
+      chance of getting into one of Delhi's top colleges for commerce.
+    </p>
 
-- **Degree Name** - University Name, Year
-- **Another Degree/Certification** - Institution, Year
+    <p class="story-highlight">
+      But I never applied.
+    </p>
 
-### Professional Experience
+    <p>
+      At the time, my dad was working in Kenya, and I wanted to choose a path
+      that would give me the flexibility to travel, spend time with him and
+      continue studying.
+    </p>
 
-#### Current Role | Company Name
-*Date range*
+    <p>
+      CIMA wasn't completely unfamiliar to me. My brother was close to
+      completing the qualification when I finished school, so it was already
+      a familiar name within my family. Outside that bubble, though, things
+      were very different.
+    </p>
 
-Brief description of your responsibilities and achievements in this role.
+    <p>
+      CIMA was still relatively new in India, and people often questioned
+      whether it would lead to good career opportunities. There was a lot of
+      uncertainty around choosing it instead of following the more familiar
+      university route.
+    </p>
 
-#### Previous Role | Company Name
-*Date range*
+    <p>
+      Looking back, choosing a professional qualification at 18 without first
+      completing a university degree probably carried more risk than I fully
+      appreciated at the time. If things didn't work out, I wouldn't even
+      have a traditional undergraduate degree to fall back on.
+    </p>
 
-Brief description of your responsibilities and achievements in this role.
+    <p>
+      But I decided to take that route.
+    </p>
 
-### Personal Interests
+  </section>
 
-When I'm not working, I enjoy:
 
-- Interest 1
-- Interest 2
-- Interest 3
+  <section class="journey-section">
 
-### Contact Me
+    <h2>Starting CIMA at 18</h2>
 
-Feel free to reach out if you'd like to connect or collaborate on a project:
+    <p>
+      I moved to Kenya and started the CIMA Certificate in Business
+      Accounting. My first paper was
+      <strong>Fundamentals of Business Economics</strong>.
+    </p>
 
-- Email: [your.email@example.com](mailto:your.email@example.com)
-- LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/yourprofile)
-- GitHub: [Your GitHub](https://github.com/yourusername)
+    <p>
+      Coming straight from school, I enjoyed the freedom. Until then, almost
+      all my learning had taken place in a classroom, following somebody
+      else's timetable. With CIMA, I suddenly had much more control over how
+      quickly I progressed and how I structured my study.
+    </p>
 
-Thank you for visiting my website!
+    <p>
+      For the Certificate level, I primarily used Kaplan study texts and
+      studied independently, with help from my dad, who is a Chartered
+      Accountant. Within my first year, I completed all five Certificate-level
+      exams.
+    </p>
+
+  </section>
+
+
+  <section class="journey-section">
+
+    <h2>What Self-Study Really Involved</h2>
+
+    <p>
+      As I progressed, I realised that self-study involved considerably more
+      than simply working through a textbook.
+    </p>
+
+    <p>
+      There were inevitably topics that didn't make sense the first time I
+      read them. Without a tutor sitting in front of me to explain the same
+      concept differently, I had to find another explanation myself.
+    </p>
+
+    <p>
+      That often meant searching online, reading different explanations,
+      finding worked examples and returning to the study material until
+      something finally clicked.
+    </p>
+
+    <p class="story-highlight">
+      That takes patience.
+    </p>
+
+    <p>
+      Over time, I learned that struggling to understand something initially
+      did not mean I wasn't capable of learning it. Sometimes I simply needed
+      to find the explanation that worked for me.
+    </p>
+
+  </section>
+
+
+  <section class="journey-section">
+
+    <h2>Trying Classroom Tuition</h2>
+
+    <p>
+      When I moved into the Operational level, my confidence in self-study
+      dropped.
+    </p>
+
+    <p>
+      The subjects were becoming more advanced, and I thought I would perform
+      better with classroom tuition. I couldn't find the kind of tuition I
+      wanted in Kenya, so I returned to Delhi for a short period to attend
+      classes.
+    </p>
+
+    <p>
+      Within two or three months, I realised that classroom learning wasn't
+      really for me.
+    </p>
+
+    <p>
+      I found myself missing the flexibility of studying independently. I
+      preferred being able to move quickly through topics I understood and
+      spend longer on areas I found difficult. In a classroom, my progress was
+      tied to the pace of the batch, sometimes including waiting for one exam
+      cycle to finish before preparation for the next could begin.
+    </p>
+
+    <p>
+      So I switched back to self-study.
+    </p>
+
+    <p>
+      From then on, I used a more flexible approach. I self-studied the
+      Performance, Financial and Enterprise pillar subjects and used
+      additional support from tuition providers such as Astranti Financial
+      Training for case study preparation.
+    </p>
+
+    <div class="lesson-box">
+      <p class="lesson-label">WHAT I LEARNED</p>
+
+      <p>
+        <strong>Self-study doesn't have to mean doing everything alone.</strong>
+        For me, it meant taking ownership of my learning and recognising when
+        I could work something out independently and when external support
+        would genuinely help.
+      </p>
+    </div>
+
+  </section>
+
+
+  <section class="journey-section">
+
+    <h2>A Different Challenge: Computer-Based Exams</h2>
+
+    <p>
+      There was another difficulty I hadn't anticipated when I started.
+    </p>
+
+    <p>
+      Although objective-test assessments felt relatively manageable from a
+      practical perspective, the case study exams were much more daunting.
+    </p>
+
+    <p>
+      One of my biggest concerns wasn't even the technical knowledge.
+    </p>
+
+    <p class="story-highlight">
+      It was my typing speed.
+    </p>
+
+    <p>
+      I hadn't used computers extensively during school, and my typing speed
+      was below average. Suddenly, I had to read a business scenario,
+      interpret a requirement, decide what I wanted to say, develop an answer
+      and type it within a strict timeframe.
+    </p>
+
+    <p>
+      Alongside learning the syllabus, I had to improve my ability to
+      communicate quickly using a keyboard.
+    </p>
+
+    <div class="lesson-box">
+      <p class="lesson-label">A CASE STUDY LESSON</p>
+
+      <p>
+        <strong>
+          Knowing the answer and communicating it effectively under exam
+          conditions are not quite the same skill.
+        </strong>
+      </p>
+
+      <p>
+        That perspective has stayed with me, particularly now that I provide
+        marking and feedback on mock case study answers.
+      </p>
+    </div>
+
+  </section>
+
+
+  <section class="journey-section">
+
+    <h2>Studying Between India and Kenya</h2>
+
+    <p>
+      My CIMA journey didn't happen entirely in one country.
+    </p>
+
+    <p>
+      I continued travelling between India and Kenya while studying,
+      eventually sitting <strong>10 exams in Kenya and 7 in India</strong>.
+    </p>
+
+    <p>
+      From starting CIMA at 18, I completed all 17 exams in approximately
+      <strong>three and a half years</strong>, passing every exam at the first
+      attempt.
+    </p>
+
+  </section>
+
+
+  <section class="journey-section context-section">
+
+    <p class="section-eyebrow">IMPORTANT CONTEXT</p>
+
+    <h2>My Timeline Came With an Advantage</h2>
+
+    <p>
+      When I say that I completed CIMA in around three and a half years, I
+      think it's important to be transparent about something:
+      <strong>I was studying full-time.</strong>
+    </p>
+
+    <p>
+      At 18, I wasn't trying to fit CIMA around a full-time job. Studying was
+      my main responsibility, and that gave me considerably more control over
+      my time than many students have.
+    </p>
+
+    <p>
+      Today, particularly through marking mock exams, I see students
+      preparing for professional exams alongside demanding jobs and other
+      responsibilities. Their journeys can't fairly be compared with mine
+      simply by looking at how many months or years it takes to qualify.
+    </p>
+
+    <p>
+      My experience may give you ideas about self-study and exam preparation,
+      but <strong>your timeline does not need to look like mine for those
+      ideas to be useful to you.</strong>
+    </p>
+
+  </section>
+
+
+  <section class="journey-section">
+
+    <h2>The Results I Never Expected</h2>
+
+    <p>
+      I never started CIMA with the ambition of collecting ranks. Most of the
+      time, I was simply focused on preparing for the exam in front of me,
+      getting through it and then moving on to the next subject.
+    </p>
+
+    <p>
+      So it was a genuine surprise that, by the end of my CIMA journey, I had
+      achieved <strong>10 India ranks across the qualification</strong>,
+      including several first-place rankings.
+    </p>
+
+    <p>
+      Those results brought some experiences I certainly hadn't imagined when
+      I started CIMA at 18. I was invited to prize ceremonies, had the
+      opportunity to meet four CIMA Presidents and, in 2018, was selected as
+      a <strong>CIMA Student Face</strong>, with my testimonial and
+      photographs used for CIMA marketing, branding and PR activities in the
+      APAC region.
+    </p>
+
+    <p>
+      I was proud of those achievements, but one of the strange things about
+      exam success was how quickly my attention moved on. I could be
+      delighted with one result and then find myself worrying about the next
+      paper a few weeks later.
+    </p>
+
+  </section>
+
+
+  <section class="journey-section">
+
+    <h2>Success Didn't Make Me Less Nervous</h2>
+
+    <p>
+      P2, Advanced Management Accounting, is probably my best example. It was
+      one of the exams I felt most nervous about, yet I eventually achieved
+      <strong>India Rank 1</strong>.
+    </p>
+
+    <p>
+      That experience stayed with me. Feeling uncertain before an exam isn't
+      necessarily a reflection of how prepared you are.
+    </p>
+
+    <p>
+      Previous success didn't make every new subject easy, and I certainly
+      didn't go into each exam expecting another rank.
+    </p>
+
+    <p>
+      Every exam still needed preparation. Every unfamiliar topic still
+      needed understanding. Every case study brought a new challenge.
+    </p>
+
+    <p>
+      Perhaps that's one reason I now enjoy seeing professional exams from
+      the other side, providing marking and feedback on mock answers and
+      understanding some of the same uncertainties I experienced as a
+      student.
+    </p>
+
+  </section>
+
+
+  <section class="next-chapter">
+
+    <p class="section-eyebrow">THE NEXT CHAPTER</p>
+
+    <h2>What Happened After CIMA?</h2>
+
+    <p>
+      Completing the exams was an important milestone, but it wasn't the end
+      of the journey.
+    </p>
+
+    <p>
+      The next question was a very different one:
+    </p>
+
+    <p class="next-question">
+      What happens when you take everything you've studied and start building
+      a career in finance?
+    </p>
+
+    <p class="coming-soon">
+      The next part of my journey is coming soon.
+    </p>
+
+  </section>
+
+</div>
+
+
+<style>
+
+/* ========================================
+   JOURNEY PAGE
+======================================== */
+
+.journey-hero {
+  text-align: center;
+  padding: 75px 35px;
+  margin-bottom: 65px;
+  color: #ffffff;
+  background: linear-gradient(
+    135deg,
+    #20384d 0%,
+    #294d5c 52%,
+    #155e63 100%
+  );
+}
+
+.journey-label,
+.section-eyebrow,
+.lesson-label {
+  margin: 0 0 14px;
+  color: #3498db;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+}
+
+.journey-hero .journey-label {
+  color: #68c5ff;
+}
+
+.journey-hero h1 {
+  margin: 0 0 24px;
+  color: #ffffff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 3.2rem;
+  line-height: 1.2;
+}
+
+.journey-lead {
+  max-width: 760px;
+  margin: 0 auto;
+  color: #edf5f7;
+  font-size: 1.15rem;
+  line-height: 1.75;
+}
+
+.journey-container {
+  width: calc(100% - 60px);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.journey-section {
+  margin-bottom: 70px;
+}
+
+.journey-section h2,
+.next-chapter h2 {
+  margin: 0 0 25px;
+  color: #20384d;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2.15rem;
+  line-height: 1.3;
+}
+
+.journey-section p,
+.next-chapter p {
+  margin: 0 0 20px;
+  color: #394957;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.03rem;
+  line-height: 1.85;
+}
+
+.story-highlight {
+  color: #155e63 !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: 1.45rem !important;
+  font-weight: 600;
+}
+
+.lesson-box {
+  margin: 35px 0 0;
+  padding: 28px 30px;
+  background-color: #f1f7f8;
+  border-left: 4px solid #23858b;
+  border-radius: 0 7px 7px 0;
+}
+
+.lesson-box p:last-child {
+  margin-bottom: 0;
+}
+
+.context-section {
+  padding: 45px 40px;
+  background-color: #f4f7f9;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.next-chapter {
+  margin: 20px 0 70px;
+  padding: 50px 40px;
+  text-align: center;
+  background-color: #172635;
+  border-radius: 8px;
+}
+
+.next-chapter h2 {
+  color: #ffffff;
+}
+
+.next-chapter p {
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+  color: #dce8ec;
+}
+
+.next-question {
+  color: #ffffff !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: 1.35rem !important;
+  font-weight: 600;
+}
+
+.coming-soon {
+  margin-top: 30px !important;
+  color: #68c5ff !important;
+  font-weight: 700;
+}
+
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 768px) {
+
+  .journey-hero {
+    padding: 55px 22px;
+  }
+
+  .journey-hero h1 {
+    font-size: 2.35rem;
+  }
+
+  .journey-lead {
+    font-size: 1.02rem;
+  }
+
+  .journey-container {
+    width: calc(100% - 30px);
+  }
+
+  .journey-section {
+    margin-bottom: 55px;
+  }
+
+  .journey-section h2,
+  .next-chapter h2 {
+    font-size: 1.85rem;
+  }
+
+  .context-section,
+  .next-chapter {
+    padding: 35px 24px;
+  }
+
+  .lesson-box {
+    padding: 24px 22px;
+  }
+
+}
+
+</style>
