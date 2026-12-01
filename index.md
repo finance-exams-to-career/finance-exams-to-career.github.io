@@ -30,8 +30,8 @@ title: Home
     </p>
 
     <div class="author-line">
-      <strong>Radha Sriram, ACMA, CGMA</strong>
-      <span>FP&A Professional • CIMA & ACCA SBL Mock Exam Marker</span>
+      <strong>Radhalakshmi Sriram, ACMA, CGMA</strong>
+      <span>FP&A Professional • CIMA Case Study & ACCA SBL Mock Exam Marker</span>
     </div>
 
     <div class="hero-buttons">
