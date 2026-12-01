@@ -346,19 +346,22 @@ h3 {
 
 .hero-opening {
   max-width: 760px;
-  margin: 0 auto 20px;
-  font-size: 1.2rem;
-  line-height: 1.7;
+  margin: 0 auto 22px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.12rem;
+  line-height: 1.75;
   color: #ffffff;
-  font-weight: 500;
+  font-weight: 600;
 }
 
 .hero-intro {
+  font-family: Arial, Helvetica, sans-serif;
   font-size: 1.05rem;
   line-height: 1.75;
   max-width: 760px !important;
   margin: 0 auto 15px !important;
   color: #eef5f7;
+  font-weight: 400;
 }
 
 
