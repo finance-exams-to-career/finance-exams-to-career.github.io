@@ -23,8 +23,9 @@ permalink: /about/
     <h2>How My CIMA Journey Began</h2>
 
     <p>
-      When I finished high school in New Delhi, I had good grades and a realistic
-      chance of getting into one of Delhi's top colleges for commerce.
+      When I finished high school in New Delhi, I had good grades and a
+      realistic chance of getting into one of Delhi's top colleges for
+      commerce.
     </p>
 
     <p class="story-highlight">
@@ -167,6 +168,7 @@ permalink: /about/
     </p>
 
     <div class="lesson-box">
+
       <p class="lesson-label">WHAT I LEARNED</p>
 
       <p>
@@ -175,6 +177,7 @@ permalink: /about/
         I could work something out independently and when external support
         would genuinely help.
       </p>
+
     </div>
 
   </section>
@@ -214,6 +217,7 @@ permalink: /about/
     </p>
 
     <div class="lesson-box">
+
       <p class="lesson-label">A CASE STUDY LESSON</p>
 
       <p>
@@ -227,6 +231,7 @@ permalink: /about/
         That perspective has stayed with me, particularly now that I provide
         marking and feedback on mock case study answers.
       </p>
+
     </div>
 
   </section>
@@ -273,8 +278,8 @@ permalink: /about/
     </p>
 
     <p>
-      Today, particularly through marking mock exams, I see students
-      preparing for professional exams alongside demanding jobs and other
+      Today, particularly through marking mock exams, I see students preparing
+      for professional exams alongside demanding jobs and other
       responsibilities. Their journeys can't fairly be compared with mine
       simply by looking at how many months or years it takes to qualify.
     </p>
@@ -308,16 +313,15 @@ permalink: /about/
       Those results brought some experiences I certainly hadn't imagined when
       I started CIMA at 18. I was invited to prize ceremonies, had the
       opportunity to meet four CIMA Presidents and, in 2018, was selected as
-      a <strong>CIMA Student Face</strong>, with my testimonial and
-      photographs used for CIMA marketing, branding and PR activities in the
-      APAC region.
+      a <strong>CIMA Student Face</strong>, with my testimonial and photographs
+      used for CIMA marketing, branding and PR activities in the APAC region.
     </p>
 
     <p>
       I was proud of those achievements, but one of the strange things about
-      exam success was how quickly my attention moved on. I could be
-      delighted with one result and then find myself worrying about the next
-      paper a few weeks later.
+      exam success was how quickly my attention moved on. I could be delighted
+      with one result and then find myself worrying about the next paper a few
+      weeks later.
     </p>
 
   </section>
@@ -325,90 +329,89 @@ permalink: /about/
 
   <section class="journey-section">
 
-   <section class="journey-section">
-
-  <h2>When the Mocks and the Final Results Told Different Stories</h2>
-
-  <p>
-    Doing well in previous exams didn't automatically make me confident about
-    the next one. Two exams in particular taught me not to treat a difficult
-    mock result as a prediction of what would happen in the real exam.
-  </p>
-
-  <p>
-    The <strong>Operational Case Study</strong> was my first experience of a
-    CIMA case study exam, and I found the format daunting. I had struggled
-    with mock exams during my preparation, and failing some of them left me
-    questioning whether I was ready for the real exam.
-  </p>
-
-  <p>
-    The final result was very different from what I had feared:
-    <strong>I achieved India Rank 2 in the Operational Case Study.</strong>
-  </p>
-
-  <p>
-    I had a similar experience later with
-    <strong>P2, Advanced Management Accounting</strong>. It was one of the
-    subjects I felt most nervous about, and again my mock performance affected
-    my confidence. Yet I eventually achieved
-    <strong>India Rank 1 in the actual exam.</strong>
-  </p>
-
-  <div class="lesson-box">
-
-    <p class="lesson-label">WHAT THOSE EXPERIENCES TAUGHT ME</p>
+    <h2>When the Mocks and the Final Results Told Different Stories</h2>
 
     <p>
-      A poor mock result can be uncomfortable, particularly when the real exam
-      is getting closer. But a mock is part of the preparation process,
-      <strong>not a prediction of the final outcome.</strong>
+      Doing well in previous exams didn't automatically make me confident
+      about the next one. Two exams in particular taught me not to treat a
+      difficult mock result as a prediction of what would happen in the real
+      exam.
     </p>
 
     <p>
-      The important question isn't simply whether you passed or failed the
-      mock. It is what the mock showed you: where your knowledge was weak,
-      where your technique broke down, where you lost time and what you could
-      still improve before exam day.
+      The <strong>Operational Case Study</strong> was my first experience of a
+      CIMA case study exam, and I found the format daunting. I had struggled
+      with mock exams during my preparation, and failing some of them left me
+      questioning whether I was ready for the real exam.
     </p>
 
-  </div>
+    <p>
+      The final result was very different from what I had feared:
+      <strong>I achieved India Rank 2 in the Operational Case Study.</strong>
+    </p>
 
-  <p>
-    That perspective feels even more relevant to me now that I provide
-    marking and feedback on mock exams. I know from my own experience how easy
-    it is to look at a disappointing mock result and lose confidence.
-  </p>
+    <p>
+      I had a similar experience later with
+      <strong>P2, Advanced Management Accounting</strong>. It was one of the
+      subjects I felt most nervous about, and again my mock performance
+      affected my confidence. Yet I eventually achieved
+      <strong>India Rank 1 in the actual exam.</strong>
+    </p>
 
-  <p>
-    Sometimes, the most useful mock is the one that exposes your weaknesses
-    while you still have time to do something about them.
-  </p>
+    <div class="lesson-box">
 
-</section>
+      <p class="lesson-label">WHAT THOSE EXPERIENCES TAUGHT ME</p>
+
+      <p>
+        A poor mock result can be uncomfortable, particularly when the real
+        exam is getting closer. But a mock is part of the preparation process,
+        <strong>not a prediction of the final outcome.</strong>
+      </p>
+
+      <p>
+        The important question isn't simply whether you passed or failed the
+        mock. It is what the mock showed you: where your knowledge was weak,
+        where your technique broke down, where you lost time and what you
+        could still improve before exam day.
+      </p>
+
+    </div>
+
+    <p>
+      That perspective feels even more relevant to me now that I provide
+      marking and feedback on mock exams. I know from my own experience how
+      easy it is to look at a disappointing mock result and lose confidence.
+    </p>
+
+    <p>
+      Sometimes, the most useful mock is the one that exposes your weaknesses
+      while you still have time to do something about them.
+    </p>
+
+  </section>
 
 
- <section class="next-chapter">
+  <section class="next-chapter">
 
-  <p class="section-eyebrow">THE NEXT CHAPTER</p>
+    <p class="section-eyebrow">THE NEXT CHAPTER</p>
 
-  <h2>What Happened After CIMA?</h2>
+    <h2>What Happened After CIMA?</h2>
 
-  <p>
-    As I approached my final CIMA exam, I was still only 21 and beginning
-    to think seriously about what should come next.
-  </p>
+    <p>
+      As I approached my final CIMA exam, I was still only 21 and beginning
+      to think seriously about what should come next.
+    </p>
 
-  <p class="next-question">
-    Having skipped the traditional university route, could CIMA now open
-    the door to university in a completely different way?
-  </p>
+    <p class="next-question">
+      Having skipped the traditional university route, could CIMA now open
+      the door to university in a completely different way?
+    </p>
 
-  <a href="/university-journey/" class="chapter-button">
-    Continue My Journey →
-  </a>
+    <a href="/university-journey/" class="chapter-button">
+      Continue My Journey →
+    </a>
 
-</section>
+  </section>
 
 </div>
 
@@ -499,6 +502,11 @@ permalink: /about/
   font-weight: 600;
 }
 
+
+/* ========================================
+   LESSON BOXES
+======================================== */
+
 .lesson-box {
   margin: 35px 0 40px;
   padding: 28px 30px;
@@ -507,10 +515,14 @@ permalink: /about/
   border-radius: 0 7px 7px 0;
 }
 
-
 .lesson-box p:last-child {
   margin-bottom: 0;
 }
+
+
+/* ========================================
+   IMPORTANT CONTEXT
+======================================== */
 
 .context-section {
   padding: 45px 40px;
@@ -518,6 +530,11 @@ permalink: /about/
   border-radius: 8px;
   box-sizing: border-box;
 }
+
+
+/* ========================================
+   NEXT CHAPTER
+======================================== */
 
 .next-chapter {
   margin: 20px 0 70px;
@@ -545,10 +562,23 @@ permalink: /about/
   font-weight: 600;
 }
 
-.coming-soon {
-  margin-top: 30px !important;
-  color: #68c5ff !important;
-  font-weight: 700;
+.chapter-button {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 12px 26px;
+  background-color: #3498db;
+  color: #ffffff !important;
+  text-decoration: none !important;
+  border-radius: 4px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.chapter-button:hover {
+  background-color: #68c5ff;
+  color: #172635 !important;
+  transform: translateY(-2px);
 }
 
 
