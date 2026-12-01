@@ -14,15 +14,12 @@ title: Home
     </p>
 
     <p class="hero-intro">
-      I started my CIMA journey straight after school. Today, I'm a
-      CIMA-qualified finance professional working in FP&A, alongside
-      marking professional case study exams.
+     What I know about professional exams didn't come only from sitting them. It also came from eventually marking mock exams.
+    My journey started with CIMA straight after school, much of it through self-study, before taking me into a career in finance and FP&A. Today, alongside my finance career, I mark CIMA case study and ACCA SBL mock exams.
     </p>
 
     <p class="hero-intro">
-      I created this site to share what I've learned from studying,
-      marking and building a career in finance, and to help others
-      navigate their own journey with a little more confidence.
+Here I share what I learned as a student, what I now notice from the other side of the marking process, and what I've learned while building a career in finance.
     </p>
 
     <div class="hero-buttons">
