@@ -504,7 +504,7 @@ permalink: /about/
 }
 
 .lesson-box {
-  margin: 35px 0 0;
+  margin: 35px 0 35px;
   padding: 28px 30px;
   background-color: #f1f7f8;
   border-left: 4px solid #23858b;
