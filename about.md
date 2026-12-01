@@ -504,12 +504,13 @@ permalink: /about/
 }
 
 .lesson-box {
-  margin: 35px 0 35px;
+  margin: 35px 0 40px;
   padding: 28px 30px;
   background-color: #f1f7f8;
   border-left: 4px solid #23858b;
   border-radius: 0 7px 7px 0;
 }
+
 
 .lesson-box p:last-child {
   margin-bottom: 0;
