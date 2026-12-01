@@ -18,9 +18,7 @@ title: Home
     </p>
 
     <p class="hero-intro">
-      My journey started with CIMA straight after school, much of it through
-      self-study, before taking me into a career in finance and FP&A. Today,
-      alongside my finance career, I mark CIMA case study and ACCA SBL mock exams.
+My journey started with CIMA straight after school, much of it through self-study, before taking me into a career in finance and FP&A. Today, alongside my finance career, I mark and provide feedback across CIMA case study levels and on ACCA SBL mock exam.
     </p>
 
     <p class="hero-intro">
