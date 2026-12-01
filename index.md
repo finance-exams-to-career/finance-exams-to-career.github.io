@@ -67,27 +67,7 @@ My journey started with CIMA straight after school, much of it through self-stud
 
   <div class="featured-grid">
 
-    <div class="featured-item">
-      <div class="card-content">
-
-        <span class="card-label">MY STORY</span>
-
-        <h3>My CIMA Journey</h3>
-
-        <p>
-          My experience of starting CIMA straight after school, largely through
-          self-study, progressing through the qualification and eventually
-          building a career in finance.
-        </p>
-
-        <a href="/about" class="read-more">
-          Read My Journey →
-        </a>
-
-      </div>
-    </div>
-
-
+  
     <div class="featured-item">
       <div class="card-content">
 
