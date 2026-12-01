@@ -216,7 +216,7 @@ h3 {
 .hero {
   text-align: center;
   padding: 85px 30px;
-  background-color: var(--secondary-color);
+  background: linear-gradient(135deg, #20384d 0%, #294d5c 52%, #155e63 100%);
   color: white;
   margin-bottom: 55px;
 }
