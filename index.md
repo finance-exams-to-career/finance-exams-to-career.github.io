@@ -5,19 +5,24 @@ title: Home
 
 <div class="hero">
   <div class="hero-content">
-    <p class="hero-label">CIMA • FP&A • Case Study Insights</p>
+    <p class="hero-label">CIMA • FP&A • CASE STUDY INSIGHTS</p>
 
     <h1>My Journey Through CIMA & Finance</h1>
 
-    <p class="hero-intro">
-      I started my CIMA journey straight after school. Today, I'm a
-      CIMA-qualified finance professional working in FP&A and also mark
-      professional case study exams.
+    <p class="hero-name">
+      Hi, I'm <strong>Radha Sriram</strong>.
     </p>
 
     <p class="hero-intro">
-      I created this site to share what I've learned along the way, from
-      approaching case study exams to building a career in finance.
+      I started my CIMA journey straight after school. Today, I'm a
+      CIMA-qualified finance professional working in FP&A, alongside
+      marking professional case study exams.
+    </p>
+
+    <p class="hero-intro">
+      I created this site to share what I've learned from studying,
+      marking and building a career in finance, and to help others
+      navigate their own journey with a little more confidence.
     </p>
 
     <div class="hero-buttons">
@@ -39,10 +44,11 @@ title: Home
 
   <p>
     This website brings together my experiences as a CIMA student,
-    qualified accountant, FP&A professional and case study marker. My aim
-    is to share practical lessons that may help students with their exams,
-    give some perspective on life after qualification, and provide
-    encouragement to those building their own careers in finance.
+    qualified accountant, FP&A professional and case study marker.
+    My aim is to share practical lessons that may help students with
+    their exams, give some perspective on life after qualification,
+    and provide encouragement to those building their own careers
+    in finance.
   </p>
 </section>
 
@@ -54,15 +60,16 @@ title: Home
 
     <div class="featured-item">
       <div class="card-content">
-        <span class="card-label">My Story</span>
+        <span class="card-label">MY STORY</span>
 
         <h3>My CIMA Journey</h3>
 
         <p>
-          I started studying CIMA straight after school and eventually
-          progressed from being a student to becoming a qualified finance
-          professional. Here I share my experiences, challenges,
-          achievements and some of the lessons I picked up along the way.
+          My experience of starting CIMA straight after school,
+          largely through self-study, progressing through the
+          qualification and eventually building a career in finance.
+          I share the challenges, achievements and lessons I picked
+          up along the way.
         </p>
 
         <a href="/about" class="read-more">Read My Journey →</a>
@@ -72,15 +79,15 @@ title: Home
 
     <div class="featured-item">
       <div class="card-content">
-        <span class="card-label">For Students</span>
+        <span class="card-label">FOR STUDENTS</span>
 
         <h3>Case Study Insights</h3>
 
         <p>
           Practical observations from my experience marking professional
-          case study exams, including common weaknesses, applying knowledge
-          to a scenario, structuring answers and communicating your points
-          effectively.
+          case study exams, including common weaknesses, applying
+          knowledge to a scenario, structuring answers and communicating
+          your points effectively.
         </p>
 
         <a href="/blog" class="read-more">Explore Exam Insights →</a>
@@ -90,15 +97,15 @@ title: Home
 
     <div class="featured-item">
       <div class="card-content">
-        <span class="card-label">Beyond Qualification</span>
+        <span class="card-label">BEYOND THE EXAMS</span>
 
         <h3>A Career in Finance</h3>
 
         <p>
-          What does a career in finance actually look like after the exams?
-          I share some of my experiences working in FP&A, including
-          budgeting, forecasting, reporting, analysis, business partnering
-          and developing as a finance professional.
+          What does a career in finance actually look like after the
+          exams? I share experiences from working in FP&A, including
+          budgeting, forecasting, reporting, analysis, business
+          partnering and developing as a finance professional.
         </p>
 
         <a href="/blog" class="read-more">Explore Finance Careers →</a>
@@ -111,10 +118,8 @@ title: Home
 
 <section class="latest-posts">
   <div class="section-heading">
-    <div>
-      <p class="section-label">From the Blog</p>
-      <h2>Latest Insights</h2>
-    </div>
+    <p class="section-label">FROM THE BLOG</p>
+    <h2>Latest Insights</h2>
   </div>
 
   <ul class="post-list">
@@ -150,25 +155,25 @@ title: Home
 <section class="why-section">
   <div class="why-content">
 
-    <p class="section-label">Why I Created This Site</p>
+    <p class="section-label">WHY I CREATED THIS SITE</p>
 
     <h2>Learning from the journey, not just the destination</h2>
 
     <p>
-      When I started CIMA after school, there was a lot I was trying to
-      understand, not only about passing exams, but about where the
-      qualification could eventually take me.
+      When I started CIMA straight after school, there was a lot I was
+      trying to understand, not only about passing exams, but also about
+      where the qualification could eventually take me.
     </p>
 
     <p>
-      Since then, I've experienced the journey from both sides: first as a
-      student working towards the qualification, and later as a finance
-      professional and case study marker.
+      Since then, I've experienced the journey from different
+      perspectives: first as a student working towards the qualification,
+      then as a finance professional, and now also as a case study marker.
     </p>
 
     <p>
-      I hope sharing some of those experiences can make the journey a
-      little clearer for someone else.
+      I hope sharing some of those experiences can make the journey
+      a little clearer for someone else.
     </p>
 
   </div>
@@ -177,8 +182,8 @@ title: Home
 
 <section class="disclaimer-section">
   <p>
-    <strong>A quick note:</strong> The views and exam insights shared on
-    this website are based on my personal experiences and observations.
+    <strong>A quick note:</strong> The views and exam insights shared
+    on this website are based on my personal experiences and observations.
     They are not official guidance from CIMA, ACCA, my employers or any
     other professional body or organisation.
   </p>
@@ -187,7 +192,29 @@ title: Home
 
 <style>
 
-/* ---------- HERO ---------- */
+/* ========================================
+   TYPOGRAPHY
+======================================== */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #263544;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+
+/* ========================================
+   HERO
+======================================== */
 
 .hero {
   text-align: center;
@@ -198,28 +225,47 @@ title: Home
 }
 
 .hero-content {
-  max-width: 800px;
+  max-width: 850px;
   margin: 0 auto;
 }
 
 .hero-label {
+  font-family: Arial, Helvetica, sans-serif;
   text-transform: uppercase;
-  letter-spacing: 2px;
-  font-size: 0.85rem !important;
+  letter-spacing: 2.2px;
+  font-size: 0.82rem !important;
   font-weight: 700;
   color: #73c2fb;
-  margin-bottom: 18px !important;
+  margin-bottom: 20px !important;
 }
 
 .hero h1 {
-  font-size: 3rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 3.3rem;
+  font-weight: 600;
   line-height: 1.15;
-  margin-bottom: 25px;
+  letter-spacing: -0.025em;
+  margin-bottom: 23px;
+}
+
+.hero-name {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.25rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  margin: 0 auto 20px;
+  color: white;
+}
+
+.hero-name strong {
+  font-weight: 700;
+  color: #73c2fb;
 }
 
 .hero-intro {
-  font-size: 1.15rem;
-  line-height: 1.7;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.1rem;
+  line-height: 1.75;
   max-width: 720px !important;
   margin: 0 auto 14px !important;
   color: #f2f5f7;
@@ -234,13 +280,16 @@ title: Home
 }
 
 
-/* ---------- BUTTONS ---------- */
+/* ========================================
+   BUTTONS
+======================================== */
 
 .button {
   display: inline-block;
+  font-family: Arial, Helvetica, sans-serif;
   background-color: var(--primary-color);
   color: white;
-  padding: 12px 24px;
+  padding: 12px 25px;
   border-radius: 4px;
   text-decoration: none;
   font-weight: 600;
@@ -263,36 +312,46 @@ title: Home
 }
 
 
-/* ---------- INTRO ---------- */
+/* ========================================
+   INTRODUCTION
+======================================== */
 
 .intro-section {
   max-width: 850px;
-  margin: 0 auto 65px;
+  margin: 0 auto 70px;
   text-align: center;
 }
 
 .intro-section h2 {
+  font-family: Georgia, "Times New Roman", serif;
   color: var(--secondary-color);
-  font-size: 2rem;
-  margin-bottom: 20px;
+  font-size: 2.15rem;
+  font-weight: 600;
+  margin-bottom: 22px;
 }
 
 .intro-section p {
-  line-height: 1.75;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.8;
   font-size: 1.05rem;
+  color: #394957;
 }
 
 
-/* ---------- FEATURED CARDS ---------- */
+/* ========================================
+   EXPLORE CARDS
+======================================== */
 
 .featured-section {
-  margin-bottom: 70px;
+  margin-bottom: 75px;
 }
 
 .featured-section > h2 {
+  font-family: Georgia, "Times New Roman", serif;
   color: var(--secondary-color);
-  font-size: 2rem;
-  margin-bottom: 28px;
+  font-size: 2.15rem;
+  font-weight: 600;
+  margin-bottom: 30px;
 }
 
 .featured-grid {
@@ -312,16 +371,212 @@ title: Home
 
 .featured-item:hover {
   transform: translateY(-5px);
-  box-shadow: 0 7px 18px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
 }
 
 .card-content {
-  padding: 28px 24px;
+  padding: 30px 25px;
 }
 
 .card-label {
   display: block;
+  font-family: Arial, Helvetica, sans-serif;
   color: var(--primary-color);
   text-transform: uppercase;
-  letter-spacing: 1px;
-  font
+  letter-spacing: 1.7px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  margin-bottom: 13px;
+}
+
+.featured-item h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--secondary-color);
+  margin: 0 0 16px;
+  font-size: 1.45rem;
+  font-weight: 600;
+}
+
+.featured-item p {
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 0;
+  margin: 0 0 22px;
+  line-height: 1.7;
+  color: #445361;
+}
+
+.read-more {
+  display: inline-block;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: 600;
+  margin: 0;
+}
+
+.read-more:hover {
+  text-decoration: underline;
+}
+
+
+/* ========================================
+   LATEST POSTS
+======================================== */
+
+.latest-posts {
+  margin-bottom: 75px;
+}
+
+.section-label {
+  font-family: Arial, Helvetica, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1.8px;
+  font-size: 0.77rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-bottom: 6px;
+}
+
+.latest-posts h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--secondary-color);
+  font-size: 2.15rem;
+  font-weight: 600;
+  margin-top: 0;
+}
+
+.post-list {
+  list-style: none;
+  padding: 0;
+  margin: 25px 0 30px;
+}
+
+.post-item {
+  background: white;
+  padding: 27px;
+  margin-bottom: 18px;
+  border-radius: 6px;
+  border-left: 4px solid var(--primary-color);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+.post-title {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 600;
+  margin-top: 0;
+  margin-bottom: 5px;
+}
+
+.post-title a {
+  color: var(--secondary-color);
+  text-decoration: none;
+}
+
+.post-title a:hover {
+  color: var(--primary-color);
+}
+
+.post-meta {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.85rem;
+  color: #777;
+  margin-bottom: 12px;
+}
+
+.post-excerpt {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+
+/* ========================================
+   WHY I CREATED THIS SITE
+======================================== */
+
+.why-section {
+  background-color: #f4f7f9;
+  padding: 55px 40px;
+  margin-bottom: 45px;
+  border-radius: 7px;
+}
+
+.why-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.why-section h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--secondary-color);
+  font-size: 2.15rem;
+  font-weight: 600;
+  margin-top: 5px;
+  margin-bottom: 22px;
+}
+
+.why-section p {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.8;
+  color: #394957;
+}
+
+
+/* ========================================
+   DISCLAIMER
+======================================== */
+
+.disclaimer-section {
+  max-width: 850px;
+  margin: 0 auto 50px;
+  padding: 20px 25px;
+  background-color: #f8f9fa;
+  border-left: 3px solid #aab7c4;
+  color: #5a6670;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 900px) {
+
+  .featured-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .hero {
+    padding: 60px 20px;
+  }
+
+  .hero h1 {
+    font-size: 2.3rem;
+  }
+
+  .hero-name {
+    font-size: 1.15rem;
+  }
+
+  .hero-intro {
+    font-size: 1rem;
+  }
+
+  .intro-section {
+    padding: 0 15px;
+  }
+
+  .why-section {
+    padding: 35px 25px;
+  }
+
+}
+
+</style>
