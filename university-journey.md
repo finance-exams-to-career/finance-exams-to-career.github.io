@@ -230,13 +230,15 @@ permalink: /university-journey/
   </section>
 
 
-  <div class="journey-navigation">
+ <div class="journey-navigation">
 
-    <a href="/about/" class="back-button">
-      ← Back to My CIMA Journey
-    </a>
+  <a href="/about/" class="back-button">
+    ← Back to My CIMA Journey
+  </a>
 
-  </div>
+  <a href="/career-journey/" class="next-button">
+    Continue to My Career Journey →
+  </a>
 
 </div>
 
