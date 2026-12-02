@@ -111,7 +111,7 @@ permalink: /university-journey/
 
     <p>
       It was a two-year programme, and the distance-learning format suited
-      the way I had become accustomed to studying. I could continue working
+      the way I had become accustomed to studying. I could continue learning
       independently while also experiencing a very different type of
       education from the professional-exam route I had followed with CIMA.
     </p>
@@ -162,6 +162,67 @@ permalink: /university-journey/
       <p>
         In many ways, I was experiencing university education for the
         first time through a Master's degree.
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <section class="journey-section">
+
+    <h2>Seeing Case Studies From the Other Side</h2>
+
+    <p>
+      Around the time I started my Master's, another opportunity came along
+      that I hadn't really planned for.
+    </p>
+
+    <p>
+      I was given the opportunity to help with marking CIMA case study mock
+      exams and providing students with feedback on their answers.
+    </p>
+
+    <p>
+      At first, it was simply something new to try. I had spent the previous
+      few years preparing for CIMA exams myself, so it was interesting to
+      suddenly look at case study answers from the other side.
+    </p>
+
+    <p>
+      But the more marking I did, the more I realised how much I enjoyed it.
+      I enjoyed reading different approaches to the same requirement,
+      identifying where an answer could be stronger, and explaining through
+      feedback how a student could improve.
+    </p>
+
+    <p class="story-highlight">
+      What started as an opportunity gradually became something I genuinely
+      enjoyed doing.
+    </p>
+
+    <p>
+      It also changed the way I thought about case study exams. As a student,
+      it is easy to focus mainly on whether an answer is right or wrong. From
+      the marking side, I began to appreciate much more clearly the importance
+      of application, structure, relevance and communicating an idea in a way
+      that directly answers the requirement.
+    </p>
+
+    <div class="lesson-box">
+
+      <p class="lesson-label">A FULL-CIRCLE MOMENT</p>
+
+      <p>
+        Only a short time earlier, I had been the student preparing case study
+        answers and worrying about mock results. Now I was reading students'
+        mock answers and thinking about what feedback might help them improve.
+      </p>
+
+      <p>
+        Over time, I realised that marking and providing feedback was not just
+        something I happened to be doing alongside my studies. It was work I
+        genuinely enjoyed and wanted to continue.
       </p>
 
     </div>
@@ -265,7 +326,7 @@ permalink: /university-journey/
 
 
 /* ========================================
-   LESSON BOX
+   LESSON BOXES
 ======================================== */
 
 .lesson-box {
