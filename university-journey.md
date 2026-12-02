@@ -230,15 +230,17 @@ permalink: /university-journey/
   </section>
 
 
- <div class="journey-navigation">
+  <div class="journey-navigation">
 
-  <a href="/about/" class="back-button">
-    ← Back to My CIMA Journey
-  </a>
+    <a href="/about/" class="back-button">
+      ← Back to My CIMA Journey
+    </a>
 
-  <a href="/career-journey/" class="next-button">
-    Continue to My Career Journey →
-  </a>
+    <a href="/career-journey/" class="next-button">
+      Continue to My Career Journey →
+    </a>
+
+  </div>
 
 </div>
 
@@ -352,21 +354,54 @@ permalink: /university-journey/
   margin: 20px 0 70px;
   padding-top: 30px;
   border-top: 1px solid #dce5e9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
 }
 
-.back-button {
-  display: inline-block;
-  padding: 12px 22px;
-  color: #1769aa !important;
+.back-button,
+.next-button {
+  display: inline-block !important;
+  padding: 12px 22px !important;
   text-decoration: none !important;
-  font-weight: 600;
-  border: 1px solid #b9ccd8;
-  border-radius: 4px;
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-weight: 600 !important;
+  border-radius: 4px !important;
+  box-sizing: border-box;
 }
 
-.back-button:hover {
-  background-color: #eef5f8;
+.back-button,
+.back-button:link,
+.back-button:visited {
+  color: #1769aa !important;
+  background-color: transparent !important;
+  border: 1px solid #b9ccd8 !important;
+}
+
+.back-button:hover,
+.back-button:active {
+  background-color: #eef5f8 !important;
   color: #155e63 !important;
+  text-decoration: none !important;
+}
+
+.next-button,
+.next-button:link,
+.next-button:visited {
+  background-color: #3498db !important;
+  color: #ffffff !important;
+  border: 1px solid #3498db !important;
+}
+
+.next-button:hover,
+.next-button:active {
+  background-color: #2583c5 !important;
+  color: #ffffff !important;
+  border-color: #2583c5 !important;
+  text-decoration: none !important;
+  transform: translateY(-2px);
 }
 
 
@@ -402,6 +437,17 @@ permalink: /university-journey/
 
   .lesson-box {
     padding: 24px 22px;
+  }
+
+  .journey-navigation {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .back-button,
+  .next-button {
+    width: 100%;
+    text-align: center;
   }
 
 }
