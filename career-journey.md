@@ -219,8 +219,8 @@ permalink: /career-journey/
 
     <p>
       So my introduction to professional working life happened from home.
-      I would spend approximately the next <strong>24 months working
-      remotely</strong>.
+      I would spend approximately the next
+      <strong>24 months working remotely</strong>.
     </p>
 
     <p>
@@ -421,6 +421,10 @@ permalink: /career-journey/
       ← Back to Chapter 2
     </a>
 
+    <a href="/uk-journey/" class="next-button">
+      Continue to Chapter 4 →
+    </a>
+
   </div>
 
 </div>
@@ -548,21 +552,54 @@ permalink: /career-journey/
   margin: 20px 0 70px;
   padding-top: 30px;
   border-top: 1px solid #dce5e9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
 }
 
-.back-button {
-  display: inline-block;
-  padding: 12px 22px;
-  color: #1769aa !important;
+.back-button,
+.next-button {
+  display: inline-block !important;
+  padding: 12px 22px !important;
   text-decoration: none !important;
-  font-weight: 600;
-  border: 1px solid #b9ccd8;
-  border-radius: 4px;
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-weight: 600 !important;
+  border-radius: 4px !important;
+  box-sizing: border-box;
 }
 
-.back-button:hover {
-  background-color: #eef5f8;
+.back-button,
+.back-button:link,
+.back-button:visited {
+  color: #1769aa !important;
+  background-color: transparent !important;
+  border: 1px solid #b9ccd8 !important;
+}
+
+.back-button:hover,
+.back-button:active {
+  background-color: #eef5f8 !important;
   color: #155e63 !important;
+  text-decoration: none !important;
+}
+
+.next-button,
+.next-button:link,
+.next-button:visited {
+  background-color: #3498db !important;
+  color: #ffffff !important;
+  border: 1px solid #3498db !important;
+}
+
+.next-button:hover,
+.next-button:active {
+  background-color: #2583c5 !important;
+  color: #ffffff !important;
+  border-color: #2583c5 !important;
+  text-decoration: none !important;
+  transform: translateY(-2px);
 }
 
 
@@ -599,6 +636,17 @@ permalink: /career-journey/
   .lesson-box,
   .membership-section {
     padding: 24px 22px;
+  }
+
+  .journey-navigation {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .back-button,
+  .next-button {
+    width: 100%;
+    text-align: center;
   }
 
 }
