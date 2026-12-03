@@ -47,7 +47,7 @@ permalink: /uk-journey/
     </p>
 
     <p class="story-highlight">
-      I was a CIMA member with several years of practical finance experience
+      I was a CIMA member with nearly 4 years of practical finance experience
       behind me.
     </p>
 
