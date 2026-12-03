@@ -14,7 +14,7 @@ For Objective Tests, mocks are largely about testing whether you know the syllab
 
 For Case Study exams, they need to do much more.
 
-## Objective Tests: Knowing It and Applying It Quickly
+## Objective Tests: Knowing The Theory and Applying It Quickly
 
 For the **Performance and Financial pillars**, mocks can help you test both your technical understanding and how efficiently you can use it.
 
