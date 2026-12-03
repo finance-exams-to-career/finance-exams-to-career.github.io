@@ -352,11 +352,11 @@ permalink: /uk-journey/
   <div class="journey-navigation">
 
     <a href="/career-journey/" class="back-button">
-      ← Back to Chapter 3
+      ← Back to My Career Journey
     </a>
 
     <a href="/" class="home-button">
-      Back to My Career Journey →
+      Back to Home →
     </a>
 
   </div>
