@@ -418,11 +418,11 @@ permalink: /career-journey/
   <div class="journey-navigation">
 
     <a href="/university-journey/" class="back-button">
-      ← Back to Chapter 2
+      ← Back to University Journey
     </a>
 
     <a href="/uk-journey/" class="next-button">
-      Continue to Chapter 4 →
+      Continue to My UK Journey →
     </a>
 
   </div>
