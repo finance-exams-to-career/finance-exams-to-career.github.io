@@ -1,15 +1,78 @@
 <header class="site-header">
   <div class="container">
-    <a class="site-title" href="{{ "/" | relative_url }}">{{ site.title | escape }}</a>
-    
+
+    <a class="site-title" href="{{ '/' | relative_url }}">
+      {{ site.title | escape }}
+    </a>
+
     <nav class="site-nav">
       <ul>
-        <li><a href="{{ "/" | relative_url }}">Home</a></li>
-        <li><a href="{{ "/about" | relative_url }}">About</a></li>
-        <li><a href="{{ "/gallery" | relative_url }}">Gallery</a></li>
-        <li><a href="{{ "/videos" | relative_url }}">Videos</a></li>
-        <li><a href="{{ "/blog" | relative_url }}">Blog</a></li>
+        <li><a href="{{ '/' | relative_url }}">Home</a></li>
+        <li><a href="{{ '/about/' | relative_url }}">My Journey</a></li>
+        <li><a href="{{ '/blog/' | relative_url }}">Insights</a></li>
       </ul>
     </nav>
+
   </div>
 </header>
+
+<style>
+
+/* ========================================
+   WEBSITE HEADER
+======================================== */
+
+.site-header {
+  background-color: #172635 !important;
+}
+
+/* Website name */
+
+.site-header .site-title,
+.site-header .site-title:link,
+.site-header .site-title:visited,
+.site-header .site-title:active {
+  color: #ffffff !important;
+  text-decoration: none !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
+  background-image: none !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: 1.7rem !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.02em !important;
+}
+
+/* Website name hover */
+
+.site-header .site-title:hover {
+  color: #68c5ff !important;
+  text-decoration: none !important;
+}
+
+/* Navigation links */
+
+.site-header .site-nav a,
+.site-header .site-nav a:link,
+.site-header .site-nav a:visited {
+  color: #ffffff !important;
+  text-decoration: none !important;
+  font-weight: 600;
+}
+
+.site-header .site-nav a:hover {
+  color: #68c5ff !important;
+  text-decoration: none !important;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+  .site-header .site-title {
+    font-size: 1.35rem !important;
+  }
+
+}
+
+</style>
