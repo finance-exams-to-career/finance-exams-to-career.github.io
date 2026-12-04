@@ -1,44 +1,35 @@
 <footer class="site-footer">
   <div class="container">
     <div class="footer-content">
-      <p>&copy; {{ site.time | date: '%Y' }} {{ site.title | escape }}</p>
-      <p>
-        {% if site.email %}
-          <a href="mailto:{{ site.email }}">{{ site.email }}</a>
-        {% endif %}
+
+      <p class="copyright-text">
+        &copy; {{ site.time | date: '%Y' }} Radhalakshmi Sriram |
+        {{ site.title | escape }}. All rights reserved.
       </p>
-      <div class="social-links">
-        {% if site.github_username %}
-          <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener">
-            GitHub
-          </a>
-        {% endif %}
-        {% if site.twitter_username %}
-          <a href="https://twitter.com/{{ site.twitter_username }}" target="_blank" rel="noopener">
-            Twitter
-          </a>
-        {% endif %}
-      </div>
+
     </div>
   </div>
 </footer>
 
 <style>
-  .footer-content {
-    text-align: center;
+
+.footer-content {
+  text-align: center;
+  padding: 15px 20px;
+}
+
+.copyright-text {
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .copyright-text {
+    font-size: 0.8rem;
   }
-  
-  .social-links {
-    margin-top: 10px;
-  }
-  
-  .social-links a {
-    color: white;
-    margin: 0 10px;
-    text-decoration: none;
-  }
-  
-  .social-links a:hover {
-    text-decoration: underline;
-  }
+}
+
 </style>
