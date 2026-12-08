@@ -5,7 +5,6 @@ permalink: /career-journey/
 ---
 
 <div class="journey-hero">
-
   <p class="journey-label">MY JOURNEY • CHAPTER 3</p>
 
   <h1>From Qualifications to the Real World</h1>
@@ -14,7 +13,6 @@ permalink: /career-journey/
     Strong exam results had given me confidence academically. Finding my
     first job taught me that starting a career required something different.
   </p>
-
 </div>
 
 
@@ -60,6 +58,16 @@ permalink: /career-journey/
   <section class="journey-section">
 
     <h2>Six Months of Applications and Rejections</h2>
+
+    <!-- Illustration: First job search -->
+
+    <div class="journey-illustration">
+      <img
+        src="{{ '/assets/images/first-job-search.png' | relative_url }}"
+        alt="Hand-drawn illustration of a CV, envelope and laptop representing a first job search"
+        loading="lazy"
+      >
+    </div>
 
     <p>
       I started applying for finance opportunities in India and elsewhere.
@@ -516,6 +524,25 @@ permalink: /career-journey/
 
 
 /* ========================================
+   JOURNEY ILLUSTRATION
+======================================== */
+
+.journey-illustration {
+  width: 100%;
+  max-width: 280px;
+  margin: 25px auto 35px;
+  text-align: center;
+}
+
+.journey-illustration img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+
+/* ========================================
    LESSON BOXES
 ======================================== */
 
@@ -636,6 +663,11 @@ permalink: /career-journey/
   .lesson-box,
   .membership-section {
     padding: 24px 22px;
+  }
+
+  .journey-illustration {
+    max-width: 220px;
+    margin: 20px auto 30px;
   }
 
   .journey-navigation {
