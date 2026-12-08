@@ -23,7 +23,7 @@ permalink: /uk-journey/
 
     <h2>A New Country, Another Fresh Start</h2>
 
-    <!-- Illustration: Starting again in the UK -->
+    <!-- Illustration 1: Starting again in the UK -->
 
     <div class="journey-illustration">
       <img
@@ -115,6 +115,16 @@ permalink: /uk-journey/
   <section class="journey-section">
 
     <h2>The Journey I Never Planned</h2>
+
+    <!-- Illustration 2: An unexpected journey -->
+
+    <div class="journey-illustration">
+      <img
+        src="{{ '/assets/images/unexpected-journey.png' | relative_url }}"
+        alt="Hand-drawn illustration of a winding path connecting study, university and a finance career"
+        loading="lazy"
+      >
+    </div>
 
     <p>
       Very little happened in the order I might have predicted when I started
@@ -458,7 +468,7 @@ permalink: /uk-journey/
 
 
 /* ========================================
-   UK JOURNEY ILLUSTRATION
+   JOURNEY ILLUSTRATIONS
 ======================================== */
 
 .journey-illustration {
