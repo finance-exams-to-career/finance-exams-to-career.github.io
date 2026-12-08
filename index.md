@@ -73,7 +73,7 @@ title: Home
     <div class="featured-item">
       <div class="card-content">
 
-        <!-- Mock Exam Insights illustration -->
+        <!-- Illustration 1: Mock Exam Insights -->
 
         <div class="card-illustration">
           <img
@@ -104,6 +104,16 @@ title: Home
 
     <div class="featured-item">
       <div class="card-content">
+
+        <!-- Illustration 2: A Career in Finance -->
+
+        <div class="card-illustration">
+          <img
+            src="{{ '/assets/images/homepage-finance-career.png' | relative_url }}"
+            alt="Hand-drawn illustration of a calculator, financial chart and pen"
+            loading="lazy"
+          >
+        </div>
 
         <span class="card-label">BEYOND THE EXAMS</span>
 
