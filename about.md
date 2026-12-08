@@ -70,6 +70,16 @@ permalink: /about/
 
     <h2>Starting CIMA at 18</h2>
 
+    <!-- CIMA STUDY ILLUSTRATION -->
+
+    <div class="journey-illustration">
+      <img
+        src="{{ '/assets/images/cima-study.png' | relative_url }}"
+        alt="Hand-drawn illustration of an open study book, notebook and pencil"
+        loading="lazy"
+      >
+    </div>
+
     <p>
       I moved to Kenya and started the CIMA Certificate in Business
       Accounting. My first paper was
@@ -504,6 +514,25 @@ permalink: /about/
 
 
 /* ========================================
+   JOURNEY ILLUSTRATION
+======================================== */
+
+.journey-illustration {
+  width: 100%;
+  max-width: 280px;
+  margin: 25px auto 35px;
+  text-align: center;
+}
+
+.journey-illustration img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+
+/* ========================================
    LESSON BOXES
 ======================================== */
 
@@ -622,6 +651,12 @@ permalink: /about/
     padding: 24px 22px;
   }
 
+  .journey-illustration {
+    max-width: 220px;
+    margin: 20px auto 30px;
+  }
+
 }
 
 </style>
+
