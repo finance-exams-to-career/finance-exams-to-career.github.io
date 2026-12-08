@@ -43,6 +43,54 @@ permalink: /blog/
   </div>
 
 
+  <!-- NEW: TOPICS -->
+
+  <section class="insights-topics">
+
+    <h2>Topics I Write About</h2>
+
+    <div class="topics-grid">
+
+      <div class="topic-item">
+
+        <h3>Mock Exam Insights</h3>
+
+        <p>
+          Observations about mock exams, feedback,
+          application and answer technique.
+        </p>
+
+      </div>
+
+      <div class="topic-item">
+
+        <h3>Exam Preparation</h3>
+
+        <p>
+          Lessons from my own experience of studying
+          and preparing for professional exams.
+        </p>
+
+      </div>
+
+      <div class="topic-item">
+
+        <h3>Finance Careers</h3>
+
+        <p>
+          Reflections on developing practical finance
+          experience and building a career in FP&amp;A.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ARTICLES -->
+
   <section class="posts-section">
 
     <p class="section-label">LATEST</p>
@@ -55,11 +103,11 @@ permalink: /blog/
 
       <li class="post-item">
 
-        <p class="post-category">
-          {% if post.categories %}
-            {{ post.categories | join: " • " }}
-          {% endif %}
-        </p>
+        {% if post.categories.size > 0 %}
+          <p class="post-category">
+            {{ post.categories | join: " • " | escape }}
+          </p>
+        {% endif %}
 
         <h3 class="post-title">
           <a href="{{ post.url | relative_url }}">
@@ -70,8 +118,6 @@ permalink: /blog/
         <p class="post-meta">
           {{ post.date | date: "%B %-d, %Y" }}
         </p>
-
-        <!-- Short article preview without images -->
 
         <div class="post-excerpt">
 
@@ -100,9 +146,7 @@ permalink: /blog/
 
 <style>
 
-/* ========================================
-   INSIGHTS HERO
-======================================== */
+/* HERO */
 
 .insights-hero {
   text-align: center;
@@ -131,7 +175,7 @@ permalink: /blog/
 .insights-hero h1 {
   margin: 0 0 24px;
   color: #ffffff;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: Georgia, serif;
   font-size: 3.2rem;
   line-height: 1.2;
 }
@@ -140,15 +184,11 @@ permalink: /blog/
   max-width: 760px;
   margin: 0 auto;
   color: #edf5f7;
-  font-family: Arial, Helvetica, sans-serif;
   font-size: 1.12rem;
   line-height: 1.75;
 }
 
-
-/* ========================================
-   MAIN CONTENT
-======================================== */
+/* MAIN CONTENT */
 
 .insights-container {
   width: calc(100% - 60px);
@@ -165,22 +205,58 @@ permalink: /blog/
 .insights-intro h2 {
   margin: 0 0 24px;
   color: #20384d;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: Georgia, serif;
   font-size: 2.15rem;
 }
 
 .insights-intro p {
   margin: 0 0 18px;
   color: #394957;
-  font-family: Arial, Helvetica, sans-serif;
   font-size: 1.03rem;
   line-height: 1.8;
 }
 
+/* NEW: TOPICS */
 
-/* ========================================
-   POSTS
-======================================== */
+.insights-topics {
+  margin-bottom: 75px;
+}
+
+.insights-topics h2 {
+  color: #20384d;
+  font-family: Georgia, serif;
+  font-size: 2.15rem;
+  margin-bottom: 30px;
+}
+
+.topics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.topic-item {
+  padding: 25px;
+  background-color: #f4f8f9;
+  border-radius: 7px;
+  border-top: 3px solid #23858b;
+}
+
+.topic-item h3 {
+  color: #20384d;
+  font-family: Georgia, serif;
+  font-size: 1.3rem;
+  margin: 0 0 12px;
+}
+
+.topic-item p {
+  color: #394957;
+  font-size: 0.95rem;
+  line-height: 1.75;
+  margin: 0;
+}
+
+/* POSTS */
 
 .posts-section {
   margin-bottom: 75px;
@@ -194,7 +270,7 @@ permalink: /blog/
 .posts-section > h2 {
   margin: 0 0 30px;
   color: #20384d;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: Georgia, serif;
   font-size: 2.15rem;
 }
 
@@ -210,13 +286,12 @@ permalink: /blog/
   background-color: #ffffff;
   border-left: 4px solid #3498db;
   border-radius: 6px;
-  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+  box-shadow: 0 3px 12px rgba(0,0,0,0.07);
 }
 
 .post-category {
   margin: 0 0 8px;
   color: #2980b9;
-  font-family: Arial, Helvetica, sans-serif;
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 1.2px;
@@ -225,7 +300,7 @@ permalink: /blog/
 
 .post-title {
   margin: 0 0 7px;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: Georgia, serif;
   font-size: 1.55rem;
   line-height: 1.4;
 }
@@ -243,14 +318,12 @@ permalink: /blog/
 .post-meta {
   margin: 0 0 16px;
   color: #78858f;
-  font-family: Arial, Helvetica, sans-serif;
   font-size: 0.85rem;
 }
 
 .post-excerpt {
   margin-bottom: 18px;
   color: #394957;
-  font-family: Arial, Helvetica, sans-serif;
   line-height: 1.7;
 }
 
@@ -262,7 +335,6 @@ permalink: /blog/
 .read-more:visited {
   color: #1769aa !important;
   text-decoration: none !important;
-  font-family: Arial, Helvetica, sans-serif;
   font-weight: 600;
 }
 
@@ -271,10 +343,7 @@ permalink: /blog/
   text-decoration: underline !important;
 }
 
-
-/* ========================================
-   MOBILE
-======================================== */
+/* MOBILE */
 
 @media (max-width: 768px) {
 
@@ -299,8 +368,13 @@ permalink: /blog/
   }
 
   .insights-intro h2,
-  .posts-section > h2 {
+  .posts-section > h2,
+  .insights-topics h2 {
     font-size: 1.85rem;
+  }
+
+  .topics-grid {
+    grid-template-columns: 1fr;
   }
 
   .post-item {
