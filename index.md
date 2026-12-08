@@ -10,7 +10,7 @@ title: Home
       STUDY • MOCK EXAM INSIGHTS • FINANCE CAREERS
     </p>
 
-    <h1>My Journey Through CIMA & Finance</h1>
+    <h1>My Journey Through CIMA &amp; Finance</h1>
 
     <p class="hero-opening">
       What I know about professional exams didn't come only from sitting them.
@@ -19,7 +19,7 @@ title: Home
 
     <p class="hero-intro">
       My journey started with CIMA straight after school, much of it through
-      self-study, before taking me into a career in finance and FP&A. Today,
+      self-study, before taking me into a career in finance and FP&amp;A. Today,
       alongside my finance career, I mark and provide feedback across CIMA
       case study levels and on ACCA SBL mock exams.
     </p>
@@ -32,7 +32,7 @@ title: Home
 
     <div class="author-line">
       <strong>Radhalakshmi Sriram, ACMA, CGMA</strong>
-      <span>FP&A Professional • CIMA & ACCA Mock Exam Marker</span>
+      <span>FP&amp;A Professional • CIMA &amp; ACCA Mock Exam Marker</span>
     </div>
 
     <div class="hero-buttons">
@@ -57,7 +57,7 @@ title: Home
 
   <p>
     This website brings together my experiences as a CIMA student, qualified
-    accountant, FP&A professional and mock exam marker. My aim is to share
+    accountant, FP&amp;A professional and mock exam marker. My aim is to share
     practical lessons from each stage of that journey.
   </p>
 
@@ -72,6 +72,16 @@ title: Home
 
     <div class="featured-item">
       <div class="card-content">
+
+        <!-- Mock Exam Insights illustration -->
+
+        <div class="card-illustration">
+          <img
+            src="{{ '/assets/images/homepage-mock-insights.png' | relative_url }}"
+            alt="Hand-drawn illustration of a mock exam paper, feedback annotations and clock"
+            loading="lazy"
+          >
+        </div>
 
         <span class="card-label">FOR STUDENTS</span>
 
@@ -101,7 +111,7 @@ title: Home
 
         <p>
           What does a career in finance actually look like after the exams?
-          I share experiences from working in FP&A, including budgeting,
+          I share experiences from working in FP&amp;A, including budgeting,
           forecasting, reporting, analysis and business partnering.
         </p>
 
@@ -251,9 +261,6 @@ h3 {
   background-color: #172635 !important;
 }
 
-/* Make website name look like a brand,
-   rather than an ordinary hyperlink */
-
 .site-header .site-title,
 .site-header .site-title:link,
 .site-header .site-title:visited,
@@ -270,13 +277,9 @@ h3 {
   letter-spacing: -0.02em !important;
 }
 
-/* Subtle colour change only when hovering */
-
 .site-header .site-title:hover {
   color: #68c5ff !important;
 }
-
-/* Navigation links */
 
 .site-header .site-nav a,
 .site-header .site-nav a:link,
@@ -432,7 +435,7 @@ h3 {
 
 
 /* ========================================
-   WELCOME
+   INTRODUCTION
 ======================================== */
 
 .intro-section {
@@ -493,6 +496,30 @@ h3 {
 .card-content {
   padding: 32px 30px;
 }
+
+
+/* ========================================
+   EXPLORE CARD ILLUSTRATIONS
+======================================== */
+
+.card-illustration {
+  width: 100%;
+  max-width: 240px;
+  margin: 0 auto 25px;
+  text-align: center;
+}
+
+.card-illustration img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+
+/* ========================================
+   EXPLORE CARD TEXT
+======================================== */
 
 .card-label {
   display: block;
@@ -712,6 +739,11 @@ h3 {
   .why-section h2,
   .intro-section h2 {
     font-size: 1.9rem;
+  }
+
+  .card-illustration {
+    max-width: 210px;
+    margin-bottom: 22px;
   }
 
   .why-section {
