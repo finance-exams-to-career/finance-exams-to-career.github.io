@@ -169,8 +169,16 @@ title: Home
         {{ post.date | date: "%B %-d, %Y" }}
       </p>
 
+      <!-- Short article preview without images -->
+
       <div class="post-excerpt">
-        {{ post.excerpt }}
+
+        {% if post.description %}
+          <p>{{ post.description | escape }}</p>
+        {% else %}
+          <p>{{ post.excerpt | strip_html | strip_newlines | truncatewords: 35 }}</p>
+        {% endif %}
+
       </div>
 
       <a href="{{ post.url | relative_url }}" class="read-more">
@@ -654,6 +662,10 @@ h3 {
 .post-excerpt {
   line-height: 1.7;
   margin-bottom: 15px;
+}
+
+.post-excerpt p {
+  margin: 0;
 }
 
 
