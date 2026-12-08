@@ -48,16 +48,14 @@ title: Home
 </div>
 
 
-<!-- ========================================
-     INTRODUCTION
-======================================== -->
+<!-- INTRODUCTION -->
 
 <section class="intro-section">
 
   <div class="intro-illustration">
     <img
       src="{{ '/assets/images/homepage-introduction.png' | relative_url }}"
-      alt="Hand-drawn illustration of a notebook and compass representing learning and finding your own direction"
+      alt="Hand-drawn illustration of a notebook and compass"
       loading="lazy"
     >
   </div>
@@ -80,9 +78,7 @@ title: Home
 </section>
 
 
-<!-- ========================================
-     LEARNING JOURNEY
-======================================== -->
+<!-- LEARNING JOURNEY -->
 
 <section class="content-section pathway-section">
 
@@ -99,63 +95,39 @@ title: Home
   <div class="pathway-grid">
 
     <div class="pathway-item">
-
-      <div class="pathway-symbol" aria-hidden="true">
-        01
-      </div>
-
+      <div class="pathway-symbol" aria-hidden="true">01</div>
       <h3>Studying</h3>
-
       <p>
         Building technical knowledge and finding a way of learning
         that works for you.
       </p>
-
     </div>
 
     <div class="pathway-item">
-
-      <div class="pathway-symbol" aria-hidden="true">
-        02
-      </div>
-
+      <div class="pathway-symbol" aria-hidden="true">02</div>
       <h3>Mock Exams</h3>
-
       <p>
         Testing your understanding, application and exam technique
         before the real assessment.
       </p>
-
     </div>
 
     <div class="pathway-item">
-
-      <div class="pathway-symbol" aria-hidden="true">
-        03
-      </div>
-
+      <div class="pathway-symbol" aria-hidden="true">03</div>
       <h3>Qualifications</h3>
-
       <p>
         Building on what you've learned and recognising that
         qualification is not the end of learning.
       </p>
-
     </div>
 
     <div class="pathway-item">
-
-      <div class="pathway-symbol" aria-hidden="true">
-        04
-      </div>
-
+      <div class="pathway-symbol" aria-hidden="true">04</div>
       <h3>Finance Career</h3>
-
       <p>
         Applying your knowledge, gaining experience and continuing
         to develop professionally.
       </p>
-
     </div>
 
   </div>
@@ -168,9 +140,7 @@ title: Home
 </section>
 
 
-<!-- ========================================
-     EXPLORE
-======================================== -->
+<!-- EXPLORE -->
 
 <section class="content-section featured-section" id="explore">
 
@@ -179,13 +149,12 @@ title: Home
   <div class="featured-grid">
 
     <div class="featured-item">
-
       <div class="card-content">
 
         <div class="card-illustration">
           <img
             src="{{ '/assets/images/homepage-mock-insights.png' | relative_url }}"
-            alt="Hand-drawn illustration of a mock exam paper, feedback annotations and clock"
+            alt="Hand-drawn illustration of a mock exam paper and clock"
             loading="lazy"
           >
         </div>
@@ -206,18 +175,16 @@ title: Home
         </a>
 
       </div>
-
     </div>
 
 
     <div class="featured-item">
-
       <div class="card-content">
 
         <div class="card-illustration">
           <img
             src="{{ '/assets/images/homepage-finance-career.png' | relative_url }}"
-            alt="Hand-drawn illustration of a calculator, financial chart and pen"
+            alt="Hand-drawn illustration of a calculator and financial chart"
             loading="lazy"
           >
         </div>
@@ -237,6 +204,70 @@ title: Home
         </a>
 
       </div>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- NEW: WHERE TO START -->
+
+<section class="content-section start-section">
+
+  <p class="section-label">FIND YOUR STARTING POINT</p>
+
+  <h2>Not Sure Where to Start?</h2>
+
+  <p class="start-intro">
+    Whether you're preparing for an exam or exploring a career
+    in finance, here are a few places to begin.
+  </p>
+
+  <div class="start-grid">
+
+    <div class="start-item">
+
+      <h3>Preparing for an Exam?</h3>
+
+      <p>
+        Explore practical observations about mock exams,
+        applying technical knowledge and improving your answers.
+      </p>
+
+      <a href="{{ '/blog/' | relative_url }}">
+        Explore Exam Insights →
+      </a>
+
+    </div>
+
+    <div class="start-item">
+
+      <h3>Interested in My CIMA Journey?</h3>
+
+      <p>
+        Read about choosing CIMA after school, self-study,
+        exam preparation and the lessons I learned along the way.
+      </p>
+
+      <a href="{{ '/about/' | relative_url }}">
+        Read My Journey →
+      </a>
+
+    </div>
+
+    <div class="start-item">
+
+      <h3>Thinking About a Finance Career?</h3>
+
+      <p>
+        Explore my experiences of finding a first finance role,
+        developing in FP&amp;A and navigating career changes.
+      </p>
+
+      <a href="{{ '/career-journey/' | relative_url }}">
+        Explore My Career Journey →
+      </a>
 
     </div>
 
@@ -245,9 +276,7 @@ title: Home
 </section>
 
 
-<!-- ========================================
-     LATEST INSIGHTS
-======================================== -->
+<!-- LATEST INSIGHTS -->
 
 <section class="content-section latest-posts">
 
@@ -278,13 +307,11 @@ title: Home
       </p>
 
       <div class="post-excerpt">
-
         {% if post.description %}
           <p>{{ post.description | escape }}</p>
         {% else %}
           <p>{{ post.excerpt | strip_html | strip_newlines | truncatewords: 35 }}</p>
         {% endif %}
-
       </div>
 
       <a href="{{ post.url | relative_url }}" class="read-more">
@@ -304,9 +331,7 @@ title: Home
 </section>
 
 
-<!-- ========================================
-     PERSONAL QUOTATION
-======================================== -->
+<!-- PERSONAL QUOTATION -->
 
 <section class="content-section reflection-section">
 
@@ -325,21 +350,15 @@ title: Home
 </section>
 
 
-<!-- ========================================
-     WHY I CREATED THIS SITE
-======================================== -->
+<!-- WHY I CREATED THIS SITE -->
 
 <section class="content-section why-section">
 
   <div class="why-content">
 
-    <p class="section-label">
-      WHY I CREATED THIS SITE
-    </p>
+    <p class="section-label">WHY I CREATED THIS SITE</p>
 
-    <h2>
-      Learning from the journey, not just the destination
-    </h2>
+    <h2>Learning from the journey, not just the destination</h2>
 
     <p>
       When I started CIMA straight after school, there was a lot I was trying
@@ -363,9 +382,7 @@ title: Home
 </section>
 
 
-<!-- ========================================
-     DISCLAIMER
-======================================== -->
+<!-- DISCLAIMER -->
 
 <section class="disclaimer-section">
 
@@ -382,9 +399,7 @@ title: Home
 
 <style>
 
-/* ========================================
-   GLOBAL
-======================================== */
+/* GLOBAL */
 
 body {
   font-family: Arial, Helvetica, sans-serif;
@@ -407,18 +422,13 @@ main,
   padding-top: 20px !important;
 }
 
-h1,
-h2,
-h3 {
+h1, h2, h3 {
   font-family: Georgia, "Times New Roman", serif;
   font-weight: 600;
   letter-spacing: -0.02em;
 }
 
-
-/* ========================================
-   SITE HEADER
-======================================== */
+/* HEADER */
 
 .site-header {
   background-color: #172635 !important;
@@ -436,7 +446,6 @@ h3 {
   font-family: Georgia, "Times New Roman", serif !important;
   font-size: 1.7rem !important;
   font-weight: 600 !important;
-  letter-spacing: -0.02em !important;
 }
 
 .site-header .site-title:hover {
@@ -448,20 +457,14 @@ h3 {
 .site-header .site-nav a:visited {
   color: #ffffff !important;
   text-decoration: none !important;
-  border-bottom: none !important;
-  box-shadow: none !important;
   font-weight: 600;
 }
 
 .site-header .site-nav a:hover {
   color: #68c5ff !important;
-  text-decoration: none !important;
 }
 
-
-/* ========================================
-   CONTENT GRID
-======================================== */
+/* CONTENT */
 
 .content-section {
   width: calc(100% - 80px);
@@ -470,10 +473,7 @@ h3 {
   margin-right: auto;
 }
 
-
-/* ========================================
-   HERO
-======================================== */
+/* HERO */
 
 .hero {
   text-align: center;
@@ -506,14 +506,12 @@ h3 {
   color: #ffffff;
   font-size: 3.3rem;
   line-height: 1.15;
-  letter-spacing: -0.025em;
   margin-bottom: 28px;
 }
 
 .hero-opening {
   max-width: 760px;
   margin: 0 auto 22px;
-  font-family: Arial, Helvetica, sans-serif;
   font-size: 1.12rem;
   line-height: 1.75;
   color: #ffffff;
@@ -521,32 +519,26 @@ h3 {
 }
 
 .hero-intro {
-  font-family: Arial, Helvetica, sans-serif;
   font-size: 1.05rem;
   line-height: 1.75;
   max-width: 760px !important;
   margin: 0 auto 15px !important;
   color: #eef5f7;
-  font-weight: 400;
 }
 
-
-/* ========================================
-   AUTHOR
-======================================== */
+/* AUTHOR */
 
 .author-line {
   margin: 30px auto 0;
   padding-top: 22px;
   max-width: 600px;
-  border-top: 1px solid rgba(255, 255, 255, 0.22);
+  border-top: 1px solid rgba(255,255,255,0.22);
 }
 
 .author-line strong {
   display: block;
   color: #68c5ff;
   font-size: 1.08rem;
-  margin-bottom: 3px;
 }
 
 .author-line span {
@@ -555,10 +547,7 @@ h3 {
   font-size: 0.88rem;
 }
 
-
-/* ========================================
-   BUTTONS
-======================================== */
+/* BUTTONS */
 
 .hero-buttons {
   margin-top: 30px;
@@ -583,7 +572,6 @@ h3 {
 
 .button:hover {
   background-color: #2583c5;
-  color: #ffffff !important;
   transform: translateY(-2px);
 }
 
@@ -598,13 +586,9 @@ h3 {
 .button-secondary:hover {
   background-color: #eaf6fb;
   color: #155e63 !important;
-  border-color: #eaf6fb;
 }
 
-
-/* ========================================
-   INTRODUCTION
-======================================== */
+/* INTRODUCTION */
 
 .intro-section {
   max-width: 850px;
@@ -639,10 +623,7 @@ h3 {
   border-radius: 6px;
 }
 
-
-/* ========================================
-   LEARNING JOURNEY TIMELINE
-======================================== */
+/* TIMELINE */
 
 .pathway-section {
   margin-bottom: 85px;
@@ -663,7 +644,6 @@ h3 {
   max-width: 740px;
   margin: 0 auto 40px;
   color: #445361;
-  font-size: 1rem;
   line-height: 1.75;
 }
 
@@ -682,7 +662,6 @@ h3 {
   right: 12%;
   height: 2px;
   background-color: #b8d5d8;
-  z-index: 0;
 }
 
 .pathway-item {
@@ -702,7 +681,7 @@ h3 {
   color: #155e63;
   border: 2px solid #23858b;
   border-radius: 50%;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: Georgia, serif;
   font-size: 1.25rem;
   font-weight: 600;
   box-sizing: border-box;
@@ -727,13 +706,9 @@ h3 {
   color: #657681;
   font-size: 0.88rem;
   font-style: italic;
-  line-height: 1.7;
 }
 
-
-/* ========================================
-   EXPLORE
-======================================== */
+/* EXPLORE */
 
 .featured-section {
   margin-bottom: 90px;
@@ -757,20 +732,17 @@ h3 {
   flex-direction: column;
   height: 100%;
   background: #ffffff;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
   border-radius: 7px;
   overflow: hidden;
   border-top: 4px solid #3498db;
   box-sizing: border-box;
-  transition:
-    transform 0.3s ease,
-    box-shadow 0.3s ease,
-    border-color 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .featured-item:hover {
   transform: translateY(-5px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
   border-top-color: #23858b;
 }
 
@@ -823,7 +795,6 @@ h3 {
 
 .read-more,
 .read-more:visited {
-  display: inline-block;
   color: #1769aa !important;
   text-decoration: none !important;
   font-weight: 600;
@@ -834,10 +805,66 @@ h3 {
   text-decoration: underline !important;
 }
 
+/* NEW: WHERE TO START */
 
-/* ========================================
-   LATEST INSIGHTS
-======================================== */
+.start-section {
+  margin-bottom: 85px;
+}
+
+.start-section h2 {
+  color: #20384d;
+  font-size: 2.15rem;
+  margin: 8px 0 15px;
+}
+
+.start-intro {
+  color: #394957;
+  font-size: 1.03rem;
+  line-height: 1.75;
+  margin-bottom: 30px;
+}
+
+.start-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.start-item {
+  display: flex;
+  flex-direction: column;
+  padding: 28px 25px;
+  background-color: #f4f8f9;
+  border-radius: 7px;
+  border-bottom: 3px solid #23858b;
+}
+
+.start-item h3 {
+  color: #20384d;
+  font-size: 1.3rem;
+  margin: 0 0 15px;
+}
+
+.start-item p {
+  color: #445361;
+  line-height: 1.75;
+  margin: 0 0 22px;
+}
+
+.start-item a,
+.start-item a:visited {
+  margin-top: auto;
+  color: #1769aa !important;
+  font-weight: 600;
+  text-decoration: none !important;
+}
+
+.start-item a:hover {
+  color: #155e63 !important;
+  text-decoration: underline !important;
+}
+
+/* LATEST INSIGHTS */
 
 .latest-posts {
   margin-bottom: 90px;
@@ -870,7 +897,7 @@ h3 {
   margin-bottom: 22px;
   border-radius: 6px;
   border-left: 4px solid #3498db;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+  box-shadow: 0 3px 10px rgba(0,0,0,0.06);
 }
 
 .post-category {
@@ -912,10 +939,7 @@ h3 {
   margin: 0;
 }
 
-
-/* ========================================
-   PERSONAL QUOTATION
-======================================== */
+/* PERSONAL QUOTATION */
 
 .reflection-section {
   margin-bottom: 85px;
@@ -937,7 +961,7 @@ h3 {
   padding: 0;
   border: none;
   color: #155e63;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: Georgia, serif;
   font-size: 1.75rem;
   font-weight: 600;
   line-height: 1.5;
@@ -948,13 +972,9 @@ h3 {
   margin: 0 auto;
   color: #536773;
   font-size: 0.95rem;
-  line-height: 1.7;
 }
 
-
-/* ========================================
-   WHY I CREATED THIS SITE
-======================================== */
+/* WHY I CREATED THIS SITE */
 
 .why-section {
   background-color: #f1f5f7;
@@ -982,10 +1002,7 @@ h3 {
   margin-bottom: 18px;
 }
 
-
-/* ========================================
-   DISCLAIMER
-======================================== */
+/* DISCLAIMER */
 
 .disclaimer-section {
   max-width: 1000px;
@@ -1000,10 +1017,7 @@ h3 {
   line-height: 1.65;
 }
 
-
-/* ========================================
-   TABLET
-======================================== */
+/* TABLET */
 
 @media (max-width: 900px) {
 
@@ -1018,7 +1032,8 @@ h3 {
     width: calc(100% - 40px);
   }
 
-  .featured-grid {
+  .featured-grid,
+  .start-grid {
     grid-template-columns: 1fr;
   }
 
@@ -1033,10 +1048,7 @@ h3 {
 
 }
 
-
-/* ========================================
-   MOBILE
-======================================== */
+/* MOBILE */
 
 @media (max-width: 768px) {
 
@@ -1051,9 +1063,7 @@ h3 {
     width: calc(100% - 24px);
   }
 
-  .site-header .site-title,
-  .site-header .site-title:link,
-  .site-header .site-title:visited {
+  .site-header .site-title {
     font-size: 1.35rem !important;
   }
 
@@ -1081,18 +1091,17 @@ h3 {
   .latest-posts h2,
   .why-section h2,
   .intro-section h2,
-  .pathway-section > h2 {
-    font-size: 1.9rem;
+  .pathway-section > h2,
+  .start-section h2 {
+    font-size: 1.85rem;
   }
 
   .intro-illustration {
     max-width: 150px;
-    margin-bottom: 22px;
   }
 
   .card-illustration {
     max-width: 210px;
-    margin-bottom: 22px;
   }
 
   .pathway-section {
@@ -1102,14 +1111,6 @@ h3 {
   .pathway-grid {
     grid-template-columns: 1fr;
     gap: 30px;
-  }
-
-  .pathway-intro {
-    margin-bottom: 32px;
-  }
-
-  .pathway-note {
-    margin-top: 28px;
   }
 
   .reflection-section {
