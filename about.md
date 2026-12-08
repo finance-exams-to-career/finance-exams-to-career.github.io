@@ -261,6 +261,16 @@ permalink: /about/
 
     <h2>Studying Between India and Kenya</h2>
 
+    <!-- Illustration 3: India and Kenya travel -->
+
+    <div class="journey-illustration">
+      <img
+        src="{{ '/assets/images/cima-travel.png' | relative_url }}"
+        alt="Hand-drawn illustration of a suitcase and travel between India and Kenya"
+        loading="lazy"
+      >
+    </div>
+
     <p>
       My CIMA journey didn't happen entirely in one country.
     </p>
