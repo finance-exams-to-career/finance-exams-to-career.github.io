@@ -8,13 +8,43 @@ categories:
 description: "How mock exams can help differently when preparing for CIMA Objective Tests and Case Study exams."
 ---
 
+<div class="blog-illustration">
+  <img
+    src="{{ '/assets/images/blog-mock-exams.png' | relative_url }}"
+    alt="Hand-drawn illustration of a mock exam answer, magnifying glass and feedback checklist"
+    loading="lazy"
+  >
+</div>
+
+<style>
+.blog-illustration {
+  max-width: 500px;
+  margin: 25px auto 40px;
+  text-align: center;
+}
+
+.blog-illustration img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+  .blog-illustration {
+    max-width: 100%;
+    margin: 20px auto 30px;
+  }
+}
+</style>
+
 Mock exams can be useful throughout CIMA, but **what you should be getting from a mock depends on the type of exam you're preparing for.**
 
 For Objective Tests, mocks are largely about testing whether you know the syllabus well enough to recognise and apply the right technical knowledge quickly.
 
 For Case Study exams, they need to do much more.
 
-## Objective Tests: Knowing The Theory and Applying It Quickly
+## Objective Tests: Knowing the Theory and Applying It Quickly
 
 For the **Performance and Financial pillars**, mocks can help you test both your technical understanding and how efficiently you can use it.
 
