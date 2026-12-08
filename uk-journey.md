@@ -5,7 +5,6 @@ permalink: /uk-journey/
 ---
 
 <div class="journey-hero">
-
   <p class="journey-label">MY JOURNEY • CHAPTER 4</p>
 
   <h1>Starting Again, But Not From Zero</h1>
@@ -15,7 +14,6 @@ permalink: /uk-journey/
     I had qualifications, experience and a much better understanding
     of what I could bring with me.
   </p>
-
 </div>
 
 
@@ -24,6 +22,16 @@ permalink: /uk-journey/
   <section class="journey-section">
 
     <h2>A New Country, Another Fresh Start</h2>
+
+    <!-- Illustration: Starting again in the UK -->
+
+    <div class="journey-illustration">
+      <img
+        src="{{ '/assets/images/uk-new-beginning.png' | relative_url }}"
+        alt="Hand-drawn illustration of a suitcase with a London skyline representing a new beginning in the UK"
+        loading="lazy"
+      >
+    </div>
 
     <p>
       Moving to the UK meant starting again in many ways.
@@ -450,6 +458,25 @@ permalink: /uk-journey/
 
 
 /* ========================================
+   UK JOURNEY ILLUSTRATION
+======================================== */
+
+.journey-illustration {
+  width: 100%;
+  max-width: 280px;
+  margin: 25px auto 35px;
+  text-align: center;
+}
+
+.journey-illustration img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+
+/* ========================================
    JOURNEY SUMMARY
 ======================================== */
 
@@ -636,6 +663,11 @@ permalink: /uk-journey/
   .lesson-box,
   .journey-list {
     padding: 24px 22px;
+  }
+
+  .journey-illustration {
+    max-width: 220px;
+    margin: 20px auto 30px;
   }
 
   .journey-navigation {
