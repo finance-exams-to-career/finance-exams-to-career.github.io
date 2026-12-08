@@ -1,29 +1,312 @@
 ---
 layout: default
 ---
+
 <article class="post">
+
+  <!-- ARTICLE HEADER -->
+
   <header class="post-header">
-    <h1 class="post-title">{{ page.title }}</h1>
+
+    <h1 class="post-title">
+      {{ page.title | escape }}
+    </h1>
+
     <p class="post-meta">
+
       <time datetime="{{ page.date | date_to_xmlschema }}">
         {{ page.date | date: "%B %-d, %Y" }}
       </time>
+
       {% if page.author %}
-        • <span class="post-author">{{ page.author }}</span>
+        <span class="post-author">
+          • {{ page.author | escape }}
+        </span>
       {% endif %}
+
     </p>
+
   </header>
+
+
+  <!-- ARTICLE CONTENT -->
 
   <div class="post-content">
     {{ content }}
   </div>
 
-  <div class="post-navigation">
+
+  <!-- ABOUT THE AUTHOR -->
+
+  <section class="article-author-box">
+
+    <p class="author-box-label">
+      ABOUT THE AUTHOR
+    </p>
+
+    <h3>Radhalakshmi Sriram</h3>
+
+    <p>
+      I'm a CIMA-qualified FP&amp;A professional who also provides
+      marking and feedback on CIMA case study and ACCA SBL mock exams.
+    </p>
+
+    <p>
+      Through <strong>Finance: Exams to Career</strong>, I share personal
+      observations from studying, marking and working in finance.
+    </p>
+
+    <a href="{{ '/about/' | relative_url }}" class="author-journey-link">
+      Read My Journey →
+    </a>
+
+  </section>
+
+
+  <!-- ARTICLE NAVIGATION -->
+
+  <nav class="post-navigation" aria-label="Article navigation">
+
     {% if page.previous.url %}
-      <a class="prev" href="{{ page.previous.url }}">&laquo; {{ page.previous.title }}</a>
+      <a class="prev" href="{{ page.previous.url | relative_url }}">
+        &laquo; {{ page.previous.title | escape }}
+      </a>
     {% endif %}
+
     {% if page.next.url %}
-      <a class="next" href="{{ page.next.url }}">{{ page.next.title }} &raquo;</a>
+      <a class="next" href="{{ page.next.url | relative_url }}">
+        {{ page.next.title | escape }} &raquo;
+      </a>
     {% endif %}
+
+  </nav>
+
+
+  <!-- BACK TO INSIGHTS -->
+
+  <div class="back-to-insights">
+
+    <a href="{{ '/blog/' | relative_url }}">
+      ← Back to All Insights
+    </a>
+
   </div>
+
 </article>
+
+
+<style>
+
+/* ========================================
+   ARTICLE HEADER
+======================================== */
+
+.post-header {
+  margin-bottom: 35px;
+}
+
+.post-header .post-title {
+  color: #20384d;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.25;
+}
+
+.post-meta {
+  color: #78858f;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.9rem;
+}
+
+.post-author {
+  margin-left: 5px;
+}
+
+
+/* ========================================
+   ARTICLE CONTENT
+======================================== */
+
+.post-content {
+  color: #394957;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.03rem;
+  line-height: 1.85;
+}
+
+.post-content h2,
+.post-content h3 {
+  color: #20384d;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.35;
+}
+
+.post-content h2 {
+  margin-top: 45px;
+  margin-bottom: 22px;
+}
+
+.post-content h3 {
+  margin-top: 30px;
+  margin-bottom: 15px;
+}
+
+.post-content p {
+  margin-bottom: 20px;
+}
+
+.post-content blockquote {
+  margin: 30px 0;
+  padding: 18px 25px;
+  background-color: #f1f7f8;
+  border-left: 4px solid #23858b;
+  color: #155e63;
+}
+
+
+/* ========================================
+   ABOUT THE AUTHOR
+======================================== */
+
+.article-author-box {
+  margin: 65px 0 40px;
+  padding: 32px 35px;
+  background-color: #f1f7f8;
+  border-left: 4px solid #23858b;
+  border-radius: 0 7px 7px 0;
+}
+
+.author-box-label {
+  margin: 0 0 10px;
+  color: #23858b;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.article-author-box h3 {
+  margin: 0 0 18px;
+  color: #20384d;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.55rem;
+}
+
+.article-author-box p {
+  margin: 0 0 15px;
+  color: #394957;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.author-journey-link,
+.author-journey-link:visited {
+  display: inline-block;
+  margin-top: 10px;
+  color: #1769aa !important;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 600;
+  text-decoration: none !important;
+}
+
+.author-journey-link:hover {
+  color: #155e63 !important;
+  text-decoration: underline !important;
+}
+
+
+/* ========================================
+   ARTICLE NAVIGATION
+======================================== */
+
+.post-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 35px 0;
+  padding-top: 25px;
+  border-top: 1px solid #dce5e9;
+}
+
+.post-navigation a,
+.post-navigation a:visited {
+  color: #1769aa !important;
+  font-weight: 600;
+  text-decoration: none !important;
+}
+
+.post-navigation a:hover {
+  color: #155e63 !important;
+  text-decoration: underline !important;
+}
+
+
+/* ========================================
+   BACK TO INSIGHTS
+======================================== */
+
+.back-to-insights {
+  margin: 30px 0 60px;
+}
+
+.back-to-insights a,
+.back-to-insights a:visited {
+  display: inline-block;
+  padding: 12px 22px;
+  color: #1769aa !important;
+  border: 1px solid #b9ccd8;
+  border-radius: 4px;
+  text-decoration: none !important;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 600;
+}
+
+.back-to-insights a:hover {
+  background-color: #eef5f8;
+  color: #155e63 !important;
+}
+
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 768px) {
+
+  .post-header .post-title {
+    font-size: 2rem;
+  }
+
+  .post-content {
+    font-size: 1rem;
+  }
+
+  .article-author-box {
+    padding: 25px 22px;
+    margin-top: 45px;
+  }
+
+  .article-author-box h3 {
+    font-size: 1.4rem;
+  }
+
+  .post-navigation {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .post-navigation a {
+    display: block;
+  }
+
+  .back-to-insights a {
+    width: 100%;
+    text-align: center;
+    box-sizing: border-box;
+  }
+
+}
+
+</style>
