@@ -46,6 +46,16 @@ title: Home
 
 <section class="intro-section">
 
+  <!-- Illustration: Notebook and compass -->
+
+  <div class="intro-illustration">
+    <img
+      src="{{ '/assets/images/homepage-introduction.png' | relative_url }}"
+      alt="Hand-drawn illustration of a notebook and compass representing learning and finding your own direction"
+      loading="lazy"
+    >
+  </div>
+
   <h2>What You'll Find Here</h2>
 
   <p>
@@ -470,6 +480,25 @@ h3 {
 
 
 /* ========================================
+   INTRODUCTION ILLUSTRATION
+======================================== */
+
+.intro-illustration {
+  width: 100%;
+  max-width: 180px;
+  margin: 0 auto 25px;
+  text-align: center;
+}
+
+.intro-illustration img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+
+/* ========================================
    EXPLORE
 ======================================== */
 
@@ -749,6 +778,11 @@ h3 {
   .why-section h2,
   .intro-section h2 {
     font-size: 1.9rem;
+  }
+
+  .intro-illustration {
+    max-width: 150px;
+    margin-bottom: 22px;
   }
 
   .card-illustration {
