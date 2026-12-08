@@ -59,7 +59,7 @@ permalink: /career-journey/
 
     <h2>Six Months of Applications and Rejections</h2>
 
-    <!-- Illustration: First job search -->
+    <!-- Illustration 1: First job search -->
 
     <div class="journey-illustration">
       <img
@@ -210,6 +210,16 @@ permalink: /career-journey/
   <section class="journey-section">
 
     <h2>Starting Work at a Very Unusual Time</h2>
+
+    <!-- Illustration 2: Starting work remotely -->
+
+    <div class="journey-illustration">
+      <img
+        src="{{ '/assets/images/first-remote-job.png' | relative_url }}"
+        alt="Hand-drawn illustration of a home-working desk with a laptop, video call, notebook and coffee"
+        loading="lazy"
+      >
+    </div>
 
     <p>
       The timing could hardly have been stranger.
@@ -524,7 +534,7 @@ permalink: /career-journey/
 
 
 /* ========================================
-   JOURNEY ILLUSTRATION
+   JOURNEY ILLUSTRATIONS
 ======================================== */
 
 .journey-illustration {
