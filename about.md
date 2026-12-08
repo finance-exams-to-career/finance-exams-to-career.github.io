@@ -70,7 +70,7 @@ permalink: /about/
 
     <h2>Starting CIMA at 18</h2>
 
-    <!-- CIMA STUDY ILLUSTRATION -->
+    <!-- Illustration 1: Books and self-study -->
 
     <div class="journey-illustration">
       <img
@@ -196,6 +196,16 @@ permalink: /about/
   <section class="journey-section">
 
     <h2>A Different Challenge: Computer-Based Exams</h2>
+
+    <!-- Illustration 2: Keyboard and exam timing -->
+
+    <div class="journey-illustration">
+      <img
+        src="{{ '/assets/images/cima-typing.png' | relative_url }}"
+        alt="Hand-drawn illustration of a keyboard and clock representing timed computer-based exams"
+        loading="lazy"
+      >
+    </div>
 
     <p>
       There was another difficulty I hadn't anticipated when I started.
@@ -514,7 +524,7 @@ permalink: /about/
 
 
 /* ========================================
-   JOURNEY ILLUSTRATION
+   JOURNEY ILLUSTRATIONS
 ======================================== */
 
 .journey-illustration {
@@ -659,4 +669,3 @@ permalink: /about/
 }
 
 </style>
-
