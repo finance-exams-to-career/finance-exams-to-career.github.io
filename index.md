@@ -46,8 +46,6 @@ title: Home
 
 <section class="intro-section">
 
-  <!-- Illustration: Notebook and compass -->
-
   <div class="intro-illustration">
     <img
       src="{{ '/assets/images/homepage-introduction.png' | relative_url }}"
@@ -83,8 +81,6 @@ title: Home
     <div class="featured-item">
       <div class="card-content">
 
-        <!-- Illustration 1: Mock Exam Insights -->
-
         <div class="card-illustration">
           <img
             src="{{ '/assets/images/homepage-mock-insights.png' | relative_url }}"
@@ -114,8 +110,6 @@ title: Home
 
     <div class="featured-item">
       <div class="card-content">
-
-        <!-- Illustration 2: A Career in Finance -->
 
         <div class="card-illustration">
           <img
@@ -169,16 +163,12 @@ title: Home
         {{ post.date | date: "%B %-d, %Y" }}
       </p>
 
-      <!-- Short article preview without images -->
-
       <div class="post-excerpt">
-
         {% if post.description %}
           <p>{{ post.description | escape }}</p>
         {% else %}
           <p>{{ post.excerpt | strip_html | strip_newlines | truncatewords: 35 }}</p>
         {% endif %}
-
       </div>
 
       <a href="{{ post.url | relative_url }}" class="read-more">
@@ -524,24 +514,45 @@ h3 {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 30px;
+  align-items: stretch;
 }
 
+/* Equal-height cards with a teal hover accent */
+
 .featured-item {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
   background: #ffffff;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
   border-radius: 7px;
   overflow: hidden;
   border-top: 4px solid #3498db;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-sizing: border-box;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
 }
 
 .featured-item:hover {
   transform: translateY(-5px);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  border-top-color: #23858b;
 }
 
+/* Push the Explore links to the bottom */
+
 .card-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
   padding: 32px 30px;
+}
+
+.card-content > .read-more {
+  margin-top: auto;
+  align-self: flex-start;
 }
 
 
