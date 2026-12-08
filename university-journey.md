@@ -101,7 +101,7 @@ permalink: /university-journey/
 
     <h2>My First University Experience Was a Master's</h2>
 
-    <!-- Illustration: Master's degree and dissertation -->
+    <!-- Illustration 1: Master's degree and dissertation -->
 
     <div class="journey-illustration">
       <img
@@ -180,6 +180,16 @@ permalink: /university-journey/
   <section class="journey-section">
 
     <h2>Seeing Case Studies From the Other Side</h2>
+
+    <!-- Illustration 2: Mock marking and feedback -->
+
+    <div class="journey-illustration">
+      <img
+        src="{{ '/assets/images/mock-marking.png' | relative_url }}"
+        alt="Hand-drawn illustration of a fictional mock exam answer sheet with feedback annotations and a pen"
+        loading="lazy"
+      >
+    </div>
 
     <p>
       Around the time I started my Master's, another opportunity came along
@@ -338,7 +348,7 @@ permalink: /university-journey/
 
 
 /* ========================================
-   UNIVERSITY ILLUSTRATION
+   JOURNEY ILLUSTRATIONS
 ======================================== */
 
 .journey-illustration {
