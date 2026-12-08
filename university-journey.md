@@ -5,7 +5,6 @@ permalink: /university-journey/
 ---
 
 <div class="journey-hero">
-
   <p class="journey-label">MY JOURNEY • CHAPTER 2</p>
 
   <h1>From CIMA to University</h1>
@@ -14,7 +13,6 @@ permalink: /university-journey/
     As I approached the end of CIMA at 21, I found myself thinking about
     something I had skipped entirely: university.
   </p>
-
 </div>
 
 
@@ -102,6 +100,16 @@ permalink: /university-journey/
   <section class="journey-section">
 
     <h2>My First University Experience Was a Master's</h2>
+
+    <!-- Illustration: Master's degree and dissertation -->
+
+    <div class="journey-illustration">
+      <img
+        src="{{ '/assets/images/university-masters.png' | relative_url }}"
+        alt="Hand-drawn illustration of a graduation cap, dissertation papers and pen"
+        loading="lazy"
+      >
+    </div>
 
     <p>
       My search eventually led me to Aston Business School, where I
@@ -330,6 +338,25 @@ permalink: /university-journey/
 
 
 /* ========================================
+   UNIVERSITY ILLUSTRATION
+======================================== */
+
+.journey-illustration {
+  width: 100%;
+  max-width: 280px;
+  margin: 25px auto 35px;
+  text-align: center;
+}
+
+.journey-illustration img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+
+/* ========================================
    LESSON BOXES
 ======================================== */
 
@@ -437,6 +464,11 @@ permalink: /university-journey/
 
   .lesson-box {
     padding: 24px 22px;
+  }
+
+  .journey-illustration {
+    max-width: 220px;
+    margin: 20px auto 30px;
   }
 
   .journey-navigation {
