@@ -227,36 +227,48 @@ title: Home
   <div class="start-grid">
 
     <div class="start-item">
+
       <h3>Preparing for an Exam?</h3>
+
       <p>
         Explore practical observations about mock exams,
         applying technical knowledge and improving your answers.
       </p>
+
       <a href="{{ '/blog/' | relative_url }}">
         Explore Exam Insights →
       </a>
+
     </div>
 
     <div class="start-item">
+
       <h3>Interested in My CIMA Journey?</h3>
+
       <p>
         Read about choosing CIMA after school, self-study,
         exam preparation and the lessons I learned along the way.
       </p>
+
       <a href="{{ '/about/' | relative_url }}">
         Read My Journey →
       </a>
+
     </div>
 
     <div class="start-item">
+
       <h3>Thinking About a Finance Career?</h3>
+
       <p>
         Explore my experiences of finding a first finance role,
         developing in FP&amp;A and navigating career changes.
       </p>
+
       <a href="{{ '/career-journey/' | relative_url }}">
         Explore My Career Journey →
       </a>
+
     </div>
 
   </div>
@@ -387,7 +399,9 @@ title: Home
 
 <style>
 
-/* GLOBAL */
+/* ========================================
+   GLOBAL
+======================================== */
 
 body {
   font-family: Arial, Helvetica, sans-serif;
@@ -417,7 +431,9 @@ h1, h2, h3 {
 }
 
 
-/* HEADER */
+/* ========================================
+   HEADER
+======================================== */
 
 .site-header {
   background-color: #172635 !important;
@@ -454,7 +470,9 @@ h1, h2, h3 {
 }
 
 
-/* CONTENT */
+/* ========================================
+   CONTENT
+======================================== */
 
 .content-section {
   width: calc(100% - 80px);
@@ -464,7 +482,9 @@ h1, h2, h3 {
 }
 
 
-/* HERO */
+/* ========================================
+   HERO
+======================================== */
 
 .hero {
   text-align: center;
@@ -493,16 +513,12 @@ h1, h2, h3 {
   margin-bottom: 20px !important;
 }
 
-/* CHANGE 1: SLIGHTLY SMALLER HEADING */
-
 .hero h1 {
   color: #ffffff;
   font-size: 3rem;
   line-height: 1.2;
   margin-bottom: 28px;
 }
-
-/* CHANGE 2: SLIGHTLY LARGER INTRODUCTORY TEXT */
 
 .hero-opening {
   max-width: 760px;
@@ -522,7 +538,9 @@ h1, h2, h3 {
 }
 
 
-/* AUTHOR */
+/* ========================================
+   AUTHOR
+======================================== */
 
 .author-line {
   margin: 30px auto 0;
@@ -544,7 +562,9 @@ h1, h2, h3 {
 }
 
 
-/* BUTTONS */
+/* ========================================
+   BUTTONS
+======================================== */
 
 .hero-buttons {
   margin-top: 30px;
@@ -586,7 +606,9 @@ h1, h2, h3 {
 }
 
 
-/* INTRODUCTION */
+/* ========================================
+   INTRODUCTION
+======================================== */
 
 .intro-section {
   max-width: 850px;
@@ -622,7 +644,9 @@ h1, h2, h3 {
 }
 
 
-/* TIMELINE */
+/* ========================================
+   TIMELINE
+======================================== */
 
 .pathway-section {
   margin-bottom: 85px;
@@ -708,7 +732,9 @@ h1, h2, h3 {
 }
 
 
-/* EXPLORE */
+/* ========================================
+   EXPLORE
+======================================== */
 
 .featured-section {
   margin-bottom: 90px;
@@ -806,7 +832,9 @@ h1, h2, h3 {
 }
 
 
-/* WHERE TO START */
+/* ========================================
+   WHERE TO START
+======================================== */
 
 .start-section {
   margin-bottom: 85px;
@@ -831,13 +859,26 @@ h1, h2, h3 {
   gap: 22px;
 }
 
+/* NEW: HOVER EFFECT FOR STARTING-POINT CARDS */
+
 .start-item {
   display: flex;
   flex-direction: column;
   padding: 28px 25px;
-  background-color: #f4f8f9;
+  background-color: #FFFFFF;
   border-radius: 7px;
-  border-bottom: 3px solid #23858b;
+  border-bottom: 3px solid #B99A61;
+  box-shadow: 0 4px 14px rgba(25, 43, 59, 0.08);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.start-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(25, 43, 59, 0.14);
+  border-bottom-color: #192B3B;
 }
 
 .start-item h3 {
@@ -866,7 +907,9 @@ h1, h2, h3 {
 }
 
 
-/* LATEST INSIGHTS */
+/* ========================================
+   LATEST INSIGHTS
+======================================== */
 
 .latest-posts {
   margin-bottom: 90px;
@@ -942,7 +985,9 @@ h1, h2, h3 {
 }
 
 
-/* PERSONAL QUOTATION */
+/* ========================================
+   PERSONAL QUOTATION
+======================================== */
 
 .reflection-section {
   margin-bottom: 85px;
@@ -978,7 +1023,9 @@ h1, h2, h3 {
 }
 
 
-/* WHY I CREATED THIS SITE */
+/* ========================================
+   WHY I CREATED THIS SITE
+======================================== */
 
 .why-section {
   background-color: #f1f5f7;
@@ -1007,7 +1054,9 @@ h1, h2, h3 {
 }
 
 
-/* DISCLAIMER */
+/* ========================================
+   DISCLAIMER
+======================================== */
 
 .disclaimer-section {
   max-width: 1000px;
@@ -1023,7 +1072,9 @@ h1, h2, h3 {
 }
 
 
-/* TABLET */
+/* ========================================
+   TABLET
+======================================== */
 
 @media (max-width: 900px) {
 
@@ -1055,7 +1106,9 @@ h1, h2, h3 {
 }
 
 
-/* MOBILE */
+/* ========================================
+   MOBILE
+======================================== */
 
 @media (max-width: 768px) {
 
@@ -1137,3 +1190,4 @@ h1, h2, h3 {
 </style>
 
 {% include homepage-colours.html %}
+
