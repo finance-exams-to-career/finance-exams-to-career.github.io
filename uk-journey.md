@@ -694,3 +694,9 @@ permalink: /uk-journey/
 }
 
 </style>
+
+}
+
+</style>
+
+{% include inner-page-colours.html %}
