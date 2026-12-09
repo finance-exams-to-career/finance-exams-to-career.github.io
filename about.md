@@ -679,3 +679,9 @@ permalink: /about/
 }
 
 </style>
+
+}
+
+</style>
+
+{% include inner-page-colours.html %}
