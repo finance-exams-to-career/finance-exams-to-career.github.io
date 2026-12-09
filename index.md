@@ -211,7 +211,7 @@ title: Home
 </section>
 
 
-<!-- NEW: WHERE TO START -->
+<!-- WHERE TO START -->
 
 <section class="content-section start-section">
 
@@ -227,48 +227,36 @@ title: Home
   <div class="start-grid">
 
     <div class="start-item">
-
       <h3>Preparing for an Exam?</h3>
-
       <p>
         Explore practical observations about mock exams,
         applying technical knowledge and improving your answers.
       </p>
-
       <a href="{{ '/blog/' | relative_url }}">
         Explore Exam Insights →
       </a>
-
     </div>
 
     <div class="start-item">
-
       <h3>Interested in My CIMA Journey?</h3>
-
       <p>
         Read about choosing CIMA after school, self-study,
         exam preparation and the lessons I learned along the way.
       </p>
-
       <a href="{{ '/about/' | relative_url }}">
         Read My Journey →
       </a>
-
     </div>
 
     <div class="start-item">
-
       <h3>Thinking About a Finance Career?</h3>
-
       <p>
         Explore my experiences of finding a first finance role,
         developing in FP&amp;A and navigating career changes.
       </p>
-
       <a href="{{ '/career-journey/' | relative_url }}">
         Explore My Career Journey →
       </a>
-
     </div>
 
   </div>
@@ -428,6 +416,7 @@ h1, h2, h3 {
   letter-spacing: -0.02em;
 }
 
+
 /* HEADER */
 
 .site-header {
@@ -464,6 +453,7 @@ h1, h2, h3 {
   color: #68c5ff !important;
 }
 
+
 /* CONTENT */
 
 .content-section {
@@ -472,6 +462,7 @@ h1, h2, h3 {
   margin-left: auto;
   margin-right: auto;
 }
+
 
 /* HERO */
 
@@ -502,29 +493,34 @@ h1, h2, h3 {
   margin-bottom: 20px !important;
 }
 
+/* CHANGE 1: SLIGHTLY SMALLER HEADING */
+
 .hero h1 {
   color: #ffffff;
-  font-size: 3.3rem;
-  line-height: 1.15;
+  font-size: 3rem;
+  line-height: 1.2;
   margin-bottom: 28px;
 }
+
+/* CHANGE 2: SLIGHTLY LARGER INTRODUCTORY TEXT */
 
 .hero-opening {
   max-width: 760px;
   margin: 0 auto 22px;
-  font-size: 1.12rem;
+  font-size: 1.15rem;
   line-height: 1.75;
   color: #ffffff;
   font-weight: 600;
 }
 
 .hero-intro {
-  font-size: 1.05rem;
+  font-size: 1.08rem;
   line-height: 1.75;
   max-width: 760px !important;
   margin: 0 auto 15px !important;
   color: #eef5f7;
 }
+
 
 /* AUTHOR */
 
@@ -546,6 +542,7 @@ h1, h2, h3 {
   color: #dde8eb;
   font-size: 0.88rem;
 }
+
 
 /* BUTTONS */
 
@@ -588,6 +585,7 @@ h1, h2, h3 {
   color: #155e63 !important;
 }
 
+
 /* INTRODUCTION */
 
 .intro-section {
@@ -622,6 +620,7 @@ h1, h2, h3 {
   height: auto;
   border-radius: 6px;
 }
+
 
 /* TIMELINE */
 
@@ -707,6 +706,7 @@ h1, h2, h3 {
   font-size: 0.88rem;
   font-style: italic;
 }
+
 
 /* EXPLORE */
 
@@ -805,7 +805,8 @@ h1, h2, h3 {
   text-decoration: underline !important;
 }
 
-/* NEW: WHERE TO START */
+
+/* WHERE TO START */
 
 .start-section {
   margin-bottom: 85px;
@@ -863,6 +864,7 @@ h1, h2, h3 {
   color: #155e63 !important;
   text-decoration: underline !important;
 }
+
 
 /* LATEST INSIGHTS */
 
@@ -939,6 +941,7 @@ h1, h2, h3 {
   margin: 0;
 }
 
+
 /* PERSONAL QUOTATION */
 
 .reflection-section {
@@ -974,6 +977,7 @@ h1, h2, h3 {
   font-size: 0.95rem;
 }
 
+
 /* WHY I CREATED THIS SITE */
 
 .why-section {
@@ -1002,6 +1006,7 @@ h1, h2, h3 {
   margin-bottom: 18px;
 }
 
+
 /* DISCLAIMER */
 
 .disclaimer-section {
@@ -1016,6 +1021,7 @@ h1, h2, h3 {
   font-size: 0.9rem;
   line-height: 1.65;
 }
+
 
 /* TABLET */
 
@@ -1047,6 +1053,7 @@ h1, h2, h3 {
   }
 
 }
+
 
 /* MOBILE */
 
