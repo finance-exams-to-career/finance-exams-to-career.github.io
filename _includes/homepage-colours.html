@@ -1,0 +1,392 @@
+<style>
+
+/* ========================================
+   FINANCE: EXAMS TO CAREER
+   HOMEPAGE COLOUR SYSTEM
+======================================== */
+
+:root {
+  --brand-navy: #192B3B;
+  --brand-ivory: #F5F3ED;
+  --brand-gold: #B99A61;
+  --brand-slate: #65717C;
+  --brand-white: #FFFFFF;
+}
+
+
+/* ========================================
+   PAGE BACKGROUND
+======================================== */
+
+body {
+  background-color: var(--brand-ivory) !important;
+  color: var(--brand-navy);
+}
+
+
+/* ========================================
+   HEADER
+======================================== */
+
+.site-header {
+  background-color: var(--brand-navy) !important;
+  border-bottom: 2px solid var(--brand-gold);
+}
+
+.site-header .site-title,
+.site-header .site-title:link,
+.site-header .site-title:visited {
+  color: var(--brand-white) !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+}
+
+.site-header .site-title:hover {
+  color: #E3D1AE !important;
+}
+
+.site-header .site-nav a,
+.site-header .site-nav a:link,
+.site-header .site-nav a:visited {
+  color: var(--brand-white) !important;
+}
+
+.site-header .site-nav a:hover {
+  color: #E3D1AE !important;
+}
+
+
+/* ========================================
+   HERO
+======================================== */
+
+.hero {
+  background: linear-gradient(
+    135deg,
+    #192B3B 0%,
+    #243B4C 55%,
+    #30485A 100%
+  ) !important;
+}
+
+.hero h1 {
+  color: var(--brand-white) !important;
+}
+
+.hero-label {
+  color: #E3D1AE !important;
+}
+
+.hero-opening {
+  color: var(--brand-white) !important;
+}
+
+.hero-intro {
+  color: #E8EDF0 !important;
+}
+
+
+/* ========================================
+   AUTHOR DETAILS
+======================================== */
+
+.author-line {
+  border-top-color: rgba(185, 154, 97, 0.5) !important;
+}
+
+.author-line strong {
+  color: #E3D1AE !important;
+}
+
+.author-line span {
+  color: #E8EDF0 !important;
+}
+
+
+/* ========================================
+   BUTTONS
+======================================== */
+
+.hero .button,
+.hero .button:link,
+.hero .button:visited {
+  background-color: var(--brand-white) !important;
+  color: var(--brand-navy) !important;
+  border: 2px solid var(--brand-white) !important;
+}
+
+.hero .button:hover {
+  background-color: #E8E3D8 !important;
+  color: var(--brand-navy) !important;
+  border-color: #E8E3D8 !important;
+}
+
+.hero .button-secondary,
+.hero .button-secondary:link,
+.hero .button-secondary:visited {
+  background-color: transparent !important;
+  color: var(--brand-white) !important;
+  border: 2px solid var(--brand-gold) !important;
+}
+
+.hero .button-secondary:hover {
+  background-color: var(--brand-gold) !important;
+  color: var(--brand-navy) !important;
+}
+
+.latest-posts > .button,
+.latest-posts > .button:link,
+.latest-posts > .button:visited {
+  background-color: var(--brand-navy) !important;
+  color: var(--brand-white) !important;
+}
+
+.latest-posts > .button:hover {
+  background-color: #30485A !important;
+}
+
+
+/* ========================================
+   HEADINGS
+======================================== */
+
+.intro-section h2,
+.pathway-section > h2,
+.featured-section > h2,
+.start-section h2,
+.latest-posts h2,
+.why-section h2 {
+  color: var(--brand-navy) !important;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.section-label {
+  color: #806438 !important;
+}
+
+
+/* ========================================
+   INTRODUCTION
+======================================== */
+
+.intro-section {
+  background-color: var(--brand-ivory);
+}
+
+.intro-section p {
+  color: var(--brand-navy) !important;
+}
+
+
+/* ========================================
+   JOURNEY TIMELINE
+======================================== */
+
+.pathway-section {
+  background-color: var(--brand-white) !important;
+  border: 1px solid #E5DFD3;
+}
+
+.pathway-grid::before {
+  background-color: var(--brand-gold) !important;
+}
+
+.pathway-symbol {
+  background-color: var(--brand-ivory) !important;
+  border-color: var(--brand-gold) !important;
+  color: var(--brand-navy) !important;
+}
+
+.pathway-item h3 {
+  color: var(--brand-navy) !important;
+}
+
+.pathway-item p,
+.pathway-intro {
+  color: var(--brand-navy) !important;
+}
+
+.pathway-note {
+  color: var(--brand-slate) !important;
+}
+
+
+/* ========================================
+   EXPLORE CARDS
+======================================== */
+
+.featured-item {
+  background-color: var(--brand-white) !important;
+  border-top-color: var(--brand-gold) !important;
+}
+
+.featured-item:hover {
+  border-top-color: var(--brand-navy) !important;
+  box-shadow: 0 8px 22px rgba(25, 43, 59, 0.13) !important;
+}
+
+.card-label {
+  color: #806438 !important;
+}
+
+.featured-item h3 {
+  color: var(--brand-navy) !important;
+}
+
+.featured-item p {
+  color: var(--brand-navy) !important;
+}
+
+
+/* ========================================
+   STARTING POINT CARDS
+======================================== */
+
+.start-item {
+  background-color: var(--brand-white) !important;
+  border-bottom-color: var(--brand-gold) !important;
+}
+
+.start-item h3 {
+  color: var(--brand-navy) !important;
+}
+
+.start-item p,
+.start-intro {
+  color: var(--brand-navy) !important;
+}
+
+
+/* ========================================
+   LINKS
+======================================== */
+
+.read-more,
+.read-more:link,
+.read-more:visited,
+.start-item a,
+.start-item a:link,
+.start-item a:visited {
+  color: var(--brand-navy) !important;
+}
+
+.read-more:hover,
+.start-item a:hover {
+  color: #806438 !important;
+  text-decoration: underline !important;
+}
+
+
+/* ========================================
+   LATEST INSIGHTS
+======================================== */
+
+.post-item {
+  background-color: var(--brand-white) !important;
+  border-left-color: var(--brand-gold) !important;
+}
+
+.post-title a,
+.post-title a:visited {
+  color: var(--brand-navy) !important;
+}
+
+.post-title a:hover {
+  color: #806438 !important;
+}
+
+.post-category {
+  color: #806438 !important;
+}
+
+.post-meta {
+  color: var(--brand-slate) !important;
+}
+
+.post-excerpt {
+  color: var(--brand-navy) !important;
+}
+
+
+/* ========================================
+   PERSONAL QUOTATION
+======================================== */
+
+.reflection-section {
+  background-color: #EBE6DB !important;
+}
+
+.reflection-section blockquote {
+  color: var(--brand-navy) !important;
+}
+
+.reflection-section .section-label {
+  color: #806438 !important;
+}
+
+.reflection-caption {
+  color: var(--brand-slate) !important;
+}
+
+
+/* ========================================
+   WHY I CREATED THIS SITE
+======================================== */
+
+.why-section {
+  background-color: var(--brand-white) !important;
+  border-left: 4px solid var(--brand-gold);
+}
+
+.why-section p {
+  color: var(--brand-navy) !important;
+}
+
+
+/* ========================================
+   DISCLAIMER
+======================================== */
+
+.disclaimer-section {
+  background-color: #EBE6DB !important;
+  border-left-color: var(--brand-gold) !important;
+  color: var(--brand-navy) !important;
+}
+
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.site-footer {
+  background-color: var(--brand-navy) !important;
+  color: var(--brand-white) !important;
+}
+
+.site-footer p {
+  color: var(--brand-white) !important;
+}
+
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 768px) {
+
+  .hero {
+    padding: 55px 20px;
+  }
+
+  .pathway-section {
+    background-color: var(--brand-white) !important;
+  }
+
+  .featured-item,
+  .start-item,
+  .post-item {
+    box-sizing: border-box;
+  }
+
+}
+
+</style>
