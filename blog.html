@@ -43,7 +43,9 @@ permalink: /blog/
   </div>
 
 
-  <!-- NEW: TOPICS -->
+  <!-- ========================================
+       TOPICS
+  ======================================== -->
 
   <section class="insights-topics">
 
@@ -62,6 +64,7 @@ permalink: /blog/
 
       </div>
 
+
       <div class="topic-item">
 
         <h3>Exam Preparation</h3>
@@ -72,6 +75,7 @@ permalink: /blog/
         </p>
 
       </div>
+
 
       <div class="topic-item">
 
@@ -89,7 +93,9 @@ permalink: /blog/
   </section>
 
 
-  <!-- ARTICLES -->
+  <!-- ========================================
+       LATEST INSIGHTS
+  ======================================== -->
 
   <section class="posts-section">
 
@@ -104,15 +110,19 @@ permalink: /blog/
       <li class="post-item">
 
         {% if post.categories.size > 0 %}
+
           <p class="post-category">
             {{ post.categories | join: " • " | escape }}
           </p>
+
         {% endif %}
 
         <h3 class="post-title">
+
           <a href="{{ post.url | relative_url }}">
             {{ post.title | escape }}
           </a>
+
         </h3>
 
         <p class="post-meta">
@@ -122,9 +132,13 @@ permalink: /blog/
         <div class="post-excerpt">
 
           {% if post.description %}
+
             <p>{{ post.description | escape }}</p>
+
           {% else %}
+
             <p>{{ post.excerpt | strip_html | strip_newlines | truncatewords: 35 }}</p>
+
           {% endif %}
 
         </div>
@@ -146,25 +160,87 @@ permalink: /blog/
 
 <style>
 
-/* HERO */
+/* ========================================
+   FINANCE: EXAMS TO CAREER
+   INSIGHTS PAGE COLOUR SYSTEM
+======================================== */
+
+:root {
+  --brand-navy: #192B3B;
+  --brand-ivory: #F5F3ED;
+  --brand-gold: #B99A61;
+  --brand-dark-gold: #806438;
+  --brand-slate: #65717C;
+  --brand-white: #FFFFFF;
+}
+
+
+/* ========================================
+   PAGE BACKGROUND
+======================================== */
+
+body {
+  background-color: var(--brand-ivory) !important;
+  color: var(--brand-navy);
+}
+
+
+/* ========================================
+   HEADER
+======================================== */
+
+.site-header {
+  background-color: var(--brand-navy) !important;
+  border-bottom: 2px solid var(--brand-gold) !important;
+}
+
+.site-header .site-title,
+.site-header .site-title:link,
+.site-header .site-title:visited,
+.site-header .site-title:active {
+  color: var(--brand-white) !important;
+  text-decoration: none !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+}
+
+.site-header .site-title:hover {
+  color: #E3D1AE !important;
+}
+
+.site-header .site-nav a,
+.site-header .site-nav a:link,
+.site-header .site-nav a:visited {
+  color: var(--brand-white) !important;
+  text-decoration: none !important;
+}
+
+.site-header .site-nav a:hover {
+  color: #E3D1AE !important;
+}
+
+
+/* ========================================
+   INSIGHTS HERO
+======================================== */
 
 .insights-hero {
   text-align: center;
   padding: 70px 35px;
   margin-bottom: 65px;
-  color: #ffffff;
+  color: var(--brand-white);
+
   background: linear-gradient(
     135deg,
-    #20384d 0%,
-    #294d5c 52%,
-    #155e63 100%
-  );
+    #192B3B 0%,
+    #243B4C 55%,
+    #30485A 100%
+  ) !important;
 }
 
 .insights-label,
 .section-label {
   margin: 0 0 14px;
-  color: #68c5ff;
+  color: var(--brand-dark-gold);
   font-family: Arial, Helvetica, sans-serif;
   font-size: 0.78rem;
   font-weight: 700;
@@ -172,10 +248,14 @@ permalink: /blog/
   text-transform: uppercase;
 }
 
+.insights-hero .insights-label {
+  color: #E3D1AE !important;
+}
+
 .insights-hero h1 {
   margin: 0 0 24px;
-  color: #ffffff;
-  font-family: Georgia, serif;
+  color: var(--brand-white) !important;
+  font-family: Georgia, "Times New Roman", serif;
   font-size: 3.2rem;
   line-height: 1.2;
 }
@@ -183,12 +263,16 @@ permalink: /blog/
 .insights-lead {
   max-width: 760px;
   margin: 0 auto;
-  color: #edf5f7;
+  color: #E8EDF0 !important;
+  font-family: Arial, Helvetica, sans-serif;
   font-size: 1.12rem;
   line-height: 1.75;
 }
 
-/* MAIN CONTENT */
+
+/* ========================================
+   MAIN CONTENT
+======================================== */
 
 .insights-container {
   width: calc(100% - 60px);
@@ -204,73 +288,84 @@ permalink: /blog/
 
 .insights-intro h2 {
   margin: 0 0 24px;
-  color: #20384d;
-  font-family: Georgia, serif;
+  color: var(--brand-navy) !important;
+  font-family: Georgia, "Times New Roman", serif;
   font-size: 2.15rem;
 }
 
 .insights-intro p {
   margin: 0 0 18px;
-  color: #394957;
+  color: var(--brand-navy) !important;
+  font-family: Arial, Helvetica, sans-serif;
   font-size: 1.03rem;
   line-height: 1.8;
 }
 
-/* NEW: TOPICS */
+
+/* ========================================
+   TOPICS I WRITE ABOUT
+======================================== */
 
 .insights-topics {
   margin-bottom: 75px;
 }
 
 .insights-topics h2 {
-  color: #20384d;
-  font-family: Georgia, serif;
+  color: var(--brand-navy) !important;
+  font-family: Georgia, "Times New Roman", serif;
   font-size: 2.15rem;
-  margin-bottom: 30px;
+  margin: 0 0 30px;
 }
 
 .topics-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
+  align-items: stretch;
 }
 
 .topic-item {
   padding: 25px;
-  background-color: #f4f8f9;
+  background-color: var(--brand-white) !important;
   border-radius: 7px;
-  border-top: 3px solid #23858b;
+  border-top: 3px solid var(--brand-gold) !important;
+  box-shadow: 0 3px 12px rgba(25, 43, 59, 0.05);
+  box-sizing: border-box;
 }
 
 .topic-item h3 {
-  color: #20384d;
-  font-family: Georgia, serif;
+  color: var(--brand-navy) !important;
+  font-family: Georgia, "Times New Roman", serif;
   font-size: 1.3rem;
   margin: 0 0 12px;
 }
 
 .topic-item p {
-  color: #394957;
+  color: var(--brand-navy) !important;
+  font-family: Arial, Helvetica, sans-serif;
   font-size: 0.95rem;
   line-height: 1.75;
   margin: 0;
 }
 
-/* POSTS */
+
+/* ========================================
+   LATEST INSIGHTS
+======================================== */
 
 .posts-section {
   margin-bottom: 75px;
 }
 
 .posts-section .section-label {
-  color: #2980b9;
+  color: var(--brand-dark-gold) !important;
   margin-bottom: 6px;
 }
 
 .posts-section > h2 {
   margin: 0 0 30px;
-  color: #20384d;
-  font-family: Georgia, serif;
+  color: var(--brand-navy) !important;
+  font-family: Georgia, "Times New Roman", serif;
   font-size: 2.15rem;
 }
 
@@ -283,47 +378,65 @@ permalink: /blog/
 .post-item {
   margin-bottom: 25px;
   padding: 30px 32px;
-  background-color: #ffffff;
-  border-left: 4px solid #3498db;
+  background-color: var(--brand-white) !important;
+  border-left: 4px solid var(--brand-gold) !important;
   border-radius: 6px;
-  box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+  box-shadow: 0 3px 12px rgba(25, 43, 59, 0.07);
 }
+
+
+/* ========================================
+   ARTICLE CATEGORY
+======================================== */
 
 .post-category {
   margin: 0 0 8px;
-  color: #2980b9;
+  color: var(--brand-dark-gold) !important;
+  font-family: Arial, Helvetica, sans-serif;
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 1.2px;
   text-transform: uppercase;
 }
 
+
+/* ========================================
+   ARTICLE TITLE
+======================================== */
+
 .post-title {
   margin: 0 0 7px;
-  font-family: Georgia, serif;
+  font-family: Georgia, "Times New Roman", serif;
   font-size: 1.55rem;
   line-height: 1.4;
 }
 
 .post-title a,
 .post-title a:visited {
-  color: #20384d !important;
+  color: var(--brand-navy) !important;
   text-decoration: none !important;
 }
 
 .post-title a:hover {
-  color: #2980b9 !important;
+  color: var(--brand-dark-gold) !important;
 }
+
+
+/* ========================================
+   ARTICLE DATE AND DESCRIPTION
+======================================== */
 
 .post-meta {
   margin: 0 0 16px;
-  color: #78858f;
+  color: var(--brand-slate) !important;
+  font-family: Arial, Helvetica, sans-serif;
   font-size: 0.85rem;
 }
 
 .post-excerpt {
   margin-bottom: 18px;
-  color: #394957;
+  color: var(--brand-navy) !important;
+  font-family: Arial, Helvetica, sans-serif;
   line-height: 1.7;
 }
 
@@ -331,19 +444,56 @@ permalink: /blog/
   margin: 0;
 }
 
+
+/* ========================================
+   READ INSIGHT LINK
+======================================== */
+
 .read-more,
+.read-more:link,
 .read-more:visited {
-  color: #1769aa !important;
+  color: var(--brand-navy) !important;
   text-decoration: none !important;
+  font-family: Arial, Helvetica, sans-serif;
   font-weight: 600;
 }
 
 .read-more:hover {
-  color: #155e63 !important;
+  color: var(--brand-dark-gold) !important;
   text-decoration: underline !important;
 }
 
-/* MOBILE */
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.site-footer {
+  background-color: var(--brand-navy) !important;
+  color: var(--brand-white) !important;
+}
+
+.site-footer p {
+  color: var(--brand-white) !important;
+}
+
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 900px) {
+
+  .topics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+
+/* ========================================
+   MOBILE
+======================================== */
 
 @media (max-width: 768px) {
 
@@ -381,8 +531,10 @@ permalink: /blog/
     padding: 25px 22px;
   }
 
+  .topic-item {
+    padding: 24px 22px;
+  }
+
 }
 
 </style>
-
-{% include inner-page-colours.html %}
