@@ -179,7 +179,6 @@ permalink: /uk-journey/
 
   </section>
 
-
   <section class="journey-section student-section">
 
     <p class="section-eyebrow">FOR THE STUDENT READING THIS</p>
