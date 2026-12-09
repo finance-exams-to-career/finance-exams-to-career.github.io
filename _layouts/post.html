@@ -4,7 +4,9 @@ layout: default
 
 <article class="post">
 
-  <!-- ARTICLE HEADER -->
+  <!-- ========================================
+       ARTICLE HEADER
+  ======================================== -->
 
   <header class="post-header">
 
@@ -29,14 +31,18 @@ layout: default
   </header>
 
 
-  <!-- ARTICLE CONTENT -->
+  <!-- ========================================
+       ARTICLE CONTENT
+  ======================================== -->
 
   <div class="post-content">
     {{ content }}
   </div>
 
 
-  <!-- ABOUT THE AUTHOR -->
+  <!-- ========================================
+       ABOUT THE AUTHOR
+  ======================================== -->
 
   <section class="article-author-box">
 
@@ -63,7 +69,9 @@ layout: default
   </section>
 
 
-  <!-- ARTICLE NAVIGATION -->
+  <!-- ========================================
+       ARTICLE NAVIGATION
+  ======================================== -->
 
   <nav class="post-navigation" aria-label="Article navigation">
 
@@ -82,7 +90,9 @@ layout: default
   </nav>
 
 
-  <!-- BACK TO INSIGHTS -->
+  <!-- ========================================
+       BACK TO INSIGHTS
+  ======================================== -->
 
   <div class="back-to-insights">
 
@@ -98,6 +108,30 @@ layout: default
 <style>
 
 /* ========================================
+   COLOUR PALETTE
+======================================== */
+
+:root {
+  --brand-navy: #192B3B;
+  --brand-ivory: #F5F3ED;
+  --brand-gold: #B99A61;
+  --brand-dark-gold: #806438;
+  --brand-slate: #65717C;
+  --brand-white: #FFFFFF;
+}
+
+
+/* ========================================
+   PAGE BACKGROUND
+======================================== */
+
+body {
+  background-color: var(--brand-ivory) !important;
+  color: var(--brand-navy);
+}
+
+
+/* ========================================
    ARTICLE HEADER
 ======================================== */
 
@@ -106,13 +140,13 @@ layout: default
 }
 
 .post-header .post-title {
-  color: #20384d;
+  color: var(--brand-navy) !important;
   font-family: Georgia, "Times New Roman", serif;
   line-height: 1.25;
 }
 
 .post-meta {
-  color: #78858f;
+  color: var(--brand-slate) !important;
   font-family: Arial, Helvetica, sans-serif;
   font-size: 0.9rem;
 }
@@ -127,7 +161,7 @@ layout: default
 ======================================== */
 
 .post-content {
-  color: #394957;
+  color: var(--brand-navy) !important;
   font-family: Arial, Helvetica, sans-serif;
   font-size: 1.03rem;
   line-height: 1.85;
@@ -135,7 +169,7 @@ layout: default
 
 .post-content h2,
 .post-content h3 {
-  color: #20384d;
+  color: var(--brand-navy) !important;
   font-family: Georgia, "Times New Roman", serif;
   line-height: 1.35;
 }
@@ -154,31 +188,42 @@ layout: default
   margin-bottom: 20px;
 }
 
+
+/* ========================================
+   ARTICLE BLOCKQUOTES
+======================================== */
+
 .post-content blockquote {
-  margin: 30px 0;
-  padding: 18px 25px;
-  background-color: #f1f7f8;
-  border-left: 4px solid #23858b;
-  color: #155e63;
+  margin: 25px 0;
+  padding: 18px 24px;
+  background-color: var(--brand-white) !important;
+  border-left: 3px solid var(--brand-gold) !important;
+  border-radius: 0 6px 6px 0;
+  color: var(--brand-navy) !important;
+}
+
+.post-content blockquote p {
+  color: var(--brand-navy) !important;
+  margin-bottom: 0;
 }
 
 
 /* ========================================
-   ABOUT THE AUTHOR - NAVY, IVORY & GOLD
+   ABOUT THE AUTHOR
 ======================================== */
 
 .article-author-box {
   margin: 65px 0 40px;
   padding: 32px 35px;
-  background-color: #FFFFFF !important;
-  border-left: 4px solid #B99A61 !important;
+  background-color: var(--brand-white) !important;
+  border-left: 4px solid var(--brand-gold) !important;
   border-radius: 0 7px 7px 0;
   box-shadow: 0 3px 12px rgba(25, 43, 59, 0.05);
 }
 
 .author-box-label {
   margin: 0 0 10px;
-  color: #806438 !important;
+  color: var(--brand-dark-gold) !important;
   font-family: Arial, Helvetica, sans-serif;
   font-size: 0.75rem;
   font-weight: 700;
@@ -187,33 +232,35 @@ layout: default
 
 .article-author-box h3 {
   margin: 0 0 18px;
-  color: #192B3B !important;
+  color: var(--brand-navy) !important;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 1.55rem;
 }
 
 .article-author-box p {
   margin: 0 0 15px;
-  color: #192B3B !important;
+  color: var(--brand-navy) !important;
   font-family: Arial, Helvetica, sans-serif;
   font-size: 1rem;
   line-height: 1.8;
 }
 
 .article-author-box .author-journey-link,
+.article-author-box .author-journey-link:link,
 .article-author-box .author-journey-link:visited {
   display: inline-block;
   margin-top: 10px;
-  color: #192B3B !important;
+  color: var(--brand-navy) !important;
   font-family: Arial, Helvetica, sans-serif;
   font-weight: 600;
   text-decoration: none !important;
 }
 
 .article-author-box .author-journey-link:hover {
-  color: #806438 !important;
+  color: var(--brand-dark-gold) !important;
   text-decoration: underline !important;
 }
+
 
 /* ========================================
    ARTICLE NAVIGATION
@@ -227,18 +274,20 @@ layout: default
   flex-wrap: wrap;
   margin: 35px 0;
   padding-top: 25px;
-  border-top: 1px solid #dce5e9;
+  border-top: 1px solid #DED5C5;
 }
 
 .post-navigation a,
+.post-navigation a:link,
 .post-navigation a:visited {
-  color: #1769aa !important;
+  color: var(--brand-navy) !important;
+  font-family: Arial, Helvetica, sans-serif;
   font-weight: 600;
   text-decoration: none !important;
 }
 
 .post-navigation a:hover {
-  color: #155e63 !important;
+  color: var(--brand-dark-gold) !important;
   text-decoration: underline !important;
 }
 
@@ -252,20 +301,24 @@ layout: default
 }
 
 .back-to-insights a,
+.back-to-insights a:link,
 .back-to-insights a:visited {
   display: inline-block;
   padding: 12px 22px;
-  color: #1769aa !important;
-  border: 1px solid #b9ccd8;
+  color: var(--brand-navy) !important;
+  border: 1px solid var(--brand-gold) !important;
   border-radius: 4px;
+  background-color: transparent !important;
   text-decoration: none !important;
   font-family: Arial, Helvetica, sans-serif;
   font-weight: 600;
+  transition: background-color 0.3s ease;
 }
 
 .back-to-insights a:hover {
-  background-color: #eef5f8;
-  color: #155e63 !important;
+  background-color: #EBE6DB !important;
+  color: var(--brand-navy) !important;
+  border-color: var(--brand-gold) !important;
 }
 
 
@@ -281,6 +334,10 @@ layout: default
 
   .post-content {
     font-size: 1rem;
+  }
+
+  .post-content blockquote {
+    padding: 16px 20px;
   }
 
   .article-author-box {
@@ -310,9 +367,3 @@ layout: default
 }
 
 </style>
-
-}
-
-</style>
-
-{% include inner-page-colours.html %}
