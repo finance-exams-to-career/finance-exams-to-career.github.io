@@ -17,6 +17,11 @@ description: "How mock exams can help differently when preparing for CIMA Object
 </div>
 
 <style>
+
+/* ========================================
+   BLOG ILLUSTRATION
+======================================== */
+
 .blog-illustration {
   max-width: 500px;
   margin: 25px auto 40px;
@@ -30,19 +35,52 @@ description: "How mock exams can help differently when preparing for CIMA Object
   border-radius: 8px;
 }
 
+/* ========================================
+   KEY TAKEAWAY
+======================================== */
+
+.post-content .key-takeaway {
+  margin: 30px 0;
+  padding: 20px 25px;
+  background-color: #FFFFFF;
+  border-left: 4px solid #B99A61;
+  border-radius: 0 6px 6px 0;
+}
+
+.post-content .key-takeaway p {
+  margin: 0;
+  color: #192B3B;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.03rem;
+  line-height: 1.8;
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
 @media (max-width: 768px) {
+
   .blog-illustration {
     max-width: 100%;
     margin: 20px auto 30px;
   }
+
+  .post-content .key-takeaway {
+    padding: 18px 20px;
+  }
+
 }
+
 </style>
+
 
 Mock exams can be useful throughout CIMA, but **what you should be getting from a mock depends on the type of exam you're preparing for.**
 
 For Objective Tests, mocks are largely about testing whether you know the syllabus well enough to recognise and apply the right technical knowledge quickly.
 
 For Case Study exams, they need to do much more.
+
 
 ## Objective Tests: Knowing the Theory and Applying It Quickly
 
@@ -69,7 +107,8 @@ Here, mocks can help test whether you know the underlying theory and models well
 
 Either way, the mock is testing something that simply rereading your study material cannot:
 
-> **Can you recognise and use what you know when the question presents it in a different way?**
+**Can you recognise and use what you know when the question presents it in a different way?**
+
 
 ## Case Studies: This Is Where It Gets Trickier
 
@@ -81,7 +120,7 @@ In a Case Study, you suddenly have to create the answer yourself.
 
 That means being able to:
 
-> **Understand the requirement → interpret the unseen information → retrieve the relevant technical knowledge → connect it to the relevant pre-seen and unseen information → decide what matters → develop your points → construct a clear answer → do all of it under time pressure.**
+**Understand the requirement → interpret the unseen information → retrieve the relevant technical knowledge → connect it to the relevant pre-seen and unseen information → decide what matters → develop your points → construct a clear answer → do all of it under time pressure.**
 
 That's a significant change.
 
@@ -95,25 +134,33 @@ You need to recognise which parts of your technical knowledge and your understan
 
 And that's difficult to test by simply revising the syllabus or repeatedly reading the pre-seen.
 
+
 ## A Mock Makes You Produce Rather Than Recognise
 
 This is where I think mocks become particularly valuable.
 
 When revising theory, it's easy to read something and think:
 
-> *Yes, I know this.*
+*Yes, I know this.*
 
 When analysing the pre-seen, you might think:
 
-> *Yes, I understand this business.*
+*Yes, I understand this business.*
 
 Then the mock puts a requirement and some new information in front of you and asks:
 
-> **What from everything I know is actually relevant here, and how do I turn it into an answer?**
+***What from everything I know is actually relevant here, and how do I turn it into an answer?***
 
 That's a very different test.
 
-> **Knowing the theory and knowing the pre-seen are preparation. A mock tests whether you can bring them together when the unseen information and requirement arrive.**
+<div class="key-takeaway">
+  <p>
+    <strong>Knowing the theory and knowing the pre-seen are preparation.
+    A mock tests whether you can bring them together when the unseen
+    information and requirement arrive.</strong>
+  </p>
+</div>
+
 
 ## You Don't Have to Begin With a Full Mock
 
@@ -134,17 +181,21 @@ The important thing is that at some point you actually attempt the requirements 
 
 Reading someone else's model answer isn't the same thing.
 
+
 ## What Can a Case Study Mock Reveal?
 
 Quite a lot that ordinary revision may not.
+
 
 ### Technical Knowledge
 
 Did you actually have enough relevant knowledge available to answer the requirement?
 
+
 ### Requirement Interpretation
 
 Did you answer the specific question you were given, or did you write everything you knew about the topic?
+
 
 ### Pre-seen and Unseen Application
 
@@ -152,13 +203,16 @@ Did you connect your technical points to the relevant facts about the business a
 
 Or could essentially the same answer have been written about any organisation?
 
+
 ### Development
 
 Did you explain **why** a point mattered and what its implications were, or did you stop after making a statement?
 
+
 ### Time Management
 
 Did one task consume so much time that another suffered?
+
 
 ### Communication
 
@@ -168,6 +222,7 @@ This last point mattered particularly to me when I was studying because my typin
 
 I learned that knowing what I wanted to say and being able to communicate it effectively under time pressure were two different things.
 
+
 ## So, Is the Mock Mark Important?
 
 Yes, but I wouldn't make it the only thing you take away from the exercise.
@@ -176,7 +231,7 @@ A mock is also showing you **what happens when you have to turn your knowledge i
 
 That's why I wouldn't finish a mock by asking only:
 
-> **Did I pass?**
+**Did I pass?**
 
 I'd also ask:
 
@@ -191,7 +246,12 @@ I'd also ask:
 
 That information is valuable precisely because you're discovering it **before the real exam**.
 
-> **Revision helps you build your knowledge. A good mock shows you what happens when you actually have to use it.**
+<div class="key-takeaway">
+  <p>
+    <strong>Revision helps you build your knowledge. A good mock shows
+    you what happens when you actually have to use it.</strong>
+  </p>
+</div>
 
 ---
 
