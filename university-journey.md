@@ -495,3 +495,9 @@ permalink: /university-journey/
 }
 
 </style>
+
+}
+
+</style>
+
+{% include inner-page-colours.html %}
