@@ -694,3 +694,9 @@ permalink: /career-journey/
 }
 
 </style>
+
+}
+
+</style>
+
+{% include inner-page-colours.html %}
