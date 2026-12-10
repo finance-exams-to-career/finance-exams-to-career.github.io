@@ -219,7 +219,7 @@ You still need to understand where the data comes from, how it has been processe
 
 **Good analytical tools are valuable, but they cannot replace an understanding of the underlying data.**
 
-Communication is equally important.
+**Communication is equally important**.
 
 An FP&A professional might spend considerable time analysing information, but the findings need to be communicated in a way that others can understand.
 
