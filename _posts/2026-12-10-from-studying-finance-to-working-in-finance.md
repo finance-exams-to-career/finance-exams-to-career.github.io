@@ -233,7 +233,7 @@ Financial results don't exist independently of business operations.
 
 Understanding how an organisation generates revenue, incurs costs, serves customers and manages resources is essential to interpreting its performance.
 
-Professional judgement also becomes increasingly important.
+**Professional judgement also becomes increasingly important**.
 
 Forecasts depend on assumptions. Data can be incomplete. Stakeholders may have different expectations about future performance.
 
