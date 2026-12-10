@@ -121,7 +121,30 @@
   color: #68c5ff !important;
 }
 
-/* Hide hamburger on desktop */
+/* ========================================
+   HIDE ORIGINAL MINIMA MENU ICON
+======================================== */
+
+/* Hide Minima's original hamburger elements */
+
+.site-header .site-nav .menu-icon,
+.site-header .site-nav .nav-trigger,
+.site-header .site-nav label[for="nav-trigger"] {
+  display: none !important;
+}
+
+/* Hide Minima's generated hamburger icon */
+
+.site-header .custom-navigation .menu-icon,
+.site-header .custom-navigation .trigger,
+.site-header .custom-navigation input[type="checkbox"],
+.site-header .custom-navigation label {
+  display: none !important;
+}
+
+/* ========================================
+   CUSTOM MOBILE MENU BUTTON
+======================================== */
 
 .mobile-menu-toggle {
   display: none;
@@ -179,7 +202,7 @@
     border-radius: 2px;
   }
 
-  /* Hide navigation until button is clicked */
+  /* Hide navigation until opened */
 
   .site-header .custom-navigation {
     display: none !important;
@@ -240,6 +263,8 @@
 function toggleMobileMenu(button) {
 
   const navigation = document.getElementById("mobile-navigation");
+
+  if (!navigation) return;
 
   const isOpen = navigation.classList.toggle("menu-open");
 
