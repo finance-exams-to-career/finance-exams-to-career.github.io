@@ -114,6 +114,7 @@ title: Home
 <section class="content-section featured-section" id="explore">
  <h2>Explore</h2>
  <div class="featured-grid">
+
  <div class="featured-item">
  <div class="card-content">
  <div class="card-illustration">
@@ -153,11 +154,12 @@ title: Home
  I share experiences from working in FP&amp;A, including budgeting,
  forecasting, reporting, analysis and business partnering.
  </p>
- <a href="{{ '/career-journey/' | relative_url }}" class="read-more">
- Read My Career Journey →
+ <a href="{{ '/career-insights/' | relative_url }}" class="read-more">
+ Explore Career Insights →
  </a>
  </div>
  </div>
+
  </div>
 </section>
 
@@ -170,6 +172,7 @@ title: Home
  in finance, here are a few places to begin.
  </p>
  <div class="start-grid">
+
  <div class="start-item">
  <h3>Preparing for an Exam?</h3>
  <p>
@@ -180,6 +183,7 @@ title: Home
  Explore Exam Insights →
  </a>
  </div>
+
  <div class="start-item">
  <h3>Interested in My CIMA Journey?</h3>
  <p>
@@ -190,16 +194,19 @@ title: Home
  Read My Journey →
  </a>
  </div>
+
  <div class="start-item">
  <h3>Thinking About a Finance Career?</h3>
  <p>
- Explore my experiences of finding a first finance role,
- developing in FP&amp;A and navigating career changes.
+ Explore practical insights into working in finance,
+ including FP&amp;A, budgeting, forecasting,
+ reporting and business partnering.
  </p>
- <a href="{{ '/career-journey/' | relative_url }}">
- Explore My Career Journey →
+ <a href="{{ '/career-insights/' | relative_url }}">
+ Explore Career Insights →
  </a>
  </div>
+
  </div>
 </section>
 
@@ -952,4 +959,3 @@ h1, h2, h3 {
 </style>
 
 {% include homepage-colours.html %}
-
