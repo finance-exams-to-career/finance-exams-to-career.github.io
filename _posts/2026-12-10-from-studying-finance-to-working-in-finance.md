@@ -57,7 +57,7 @@ FP&A then helps answer questions such as:
 
 This brings us to an important relationship between planning and control.
 
-A statement commonly attributed to Henri Fayol captures this relationship particularly well:
+A well-known statement captures this relationship particularly well:
 
 > **"Planning without control is blind, and control without planning is useless."**
 >
