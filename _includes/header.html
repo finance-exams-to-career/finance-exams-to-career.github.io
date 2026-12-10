@@ -5,11 +5,32 @@
       {{ site.title | escape }}
     </a>
 
-    <nav class="site-nav">
+    <!-- Mobile menu button -->
+    <button
+      class="mobile-menu-toggle"
+      type="button"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="mobile-navigation"
+      onclick="toggleMobileMenu(this)"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <!-- Navigation -->
+    <nav class="site-nav custom-navigation" id="mobile-navigation">
       <ul>
-        <li><a href="{{ '/' | relative_url }}">Home</a></li>
-        <li><a href="{{ '/about/' | relative_url }}">My Journey</a></li>
-        <li><a href="{{ '/blog/' | relative_url }}">Insights</a></li>
+        <li>
+          <a href="{{ '/' | relative_url }}">Home</a>
+        </li>
+        <li>
+          <a href="{{ '/about/' | relative_url }}">My Journey</a>
+        </li>
+        <li>
+          <a href="{{ '/blog/' | relative_url }}">Insights</a>
+        </li>
       </ul>
     </nav>
 
@@ -19,14 +40,24 @@
 <style>
 
 /* ========================================
-   WEBSITE HEADER
+   HEADER
 ======================================== */
 
 .site-header {
   background-color: #172635 !important;
 }
 
-/* Website name */
+/* Header container */
+
+.site-header > .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  position: relative;
+}
+
+/* Website title */
 
 .site-header .site-title,
 .site-header .site-title:link,
@@ -43,36 +74,182 @@
   letter-spacing: -0.02em !important;
 }
 
-/* Website name hover */
-
 .site-header .site-title:hover {
   color: #68c5ff !important;
-  text-decoration: none !important;
 }
 
-/* Navigation links */
+/* ========================================
+   DESKTOP NAVIGATION
+======================================== */
 
-.site-header .site-nav a,
-.site-header .site-nav a:link,
-.site-header .site-nav a:visited {
+.site-header .custom-navigation {
+  display: block;
+  position: static;
+  float: none;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+.site-header .custom-navigation ul {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.site-header .custom-navigation li {
+  margin: 0;
+  padding: 0;
+}
+
+.site-header .custom-navigation a,
+.site-header .custom-navigation a:link,
+.site-header .custom-navigation a:visited {
+  display: block;
   color: #ffffff !important;
   text-decoration: none !important;
   font-weight: 600;
+  padding: 8px 0;
 }
 
-.site-header .site-nav a:hover {
+.site-header .custom-navigation a:hover {
   color: #68c5ff !important;
-  text-decoration: none !important;
 }
 
-/* Mobile */
+/* Hide hamburger on desktop */
+
+.mobile-menu-toggle {
+  display: none;
+}
+
+/* ========================================
+   MOBILE NAVIGATION
+======================================== */
 
 @media (max-width: 768px) {
 
+  .site-header > .container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+  }
+
   .site-header .site-title {
     font-size: 1.35rem !important;
+    flex: 1;
+    min-width: 0;
+  }
+
+  /* Hamburger button */
+
+  .mobile-menu-toggle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+
+    width: 44px;
+    height: 44px;
+
+    padding: 8px;
+    margin-left: auto;
+
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 5px;
+
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  /* Three horizontal lines */
+
+  .mobile-menu-toggle span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background-color: #ffffff;
+    border-radius: 2px;
+  }
+
+  /* Hide navigation until button is clicked */
+
+  .site-header .custom-navigation {
+    display: none !important;
+    width: 100%;
+    flex-basis: 100%;
+
+    position: static;
+    float: none;
+
+    margin-top: 15px;
+    padding: 10px 0;
+
+    background-color: #172635;
+    border: none;
+    box-shadow: none;
+  }
+
+  /* Show navigation when opened */
+
+  .site-header .custom-navigation.menu-open {
+    display: block !important;
+  }
+
+  /* Stack links vertically */
+
+  .site-header .custom-navigation ul {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+  }
+
+  .site-header .custom-navigation li {
+    display: block;
+    width: 100%;
+    margin: 0;
+  }
+
+  .site-header .custom-navigation a {
+    display: block;
+    padding: 13px 15px !important;
+    color: #ffffff !important;
+  }
+
+  .site-header .custom-navigation a:hover {
+    background-color: #294d5c;
+    color: #68c5ff !important;
   }
 
 }
 
 </style>
+
+<script>
+
+function toggleMobileMenu(button) {
+
+  const navigation = document.getElementById("mobile-navigation");
+
+  const isOpen = navigation.classList.toggle("menu-open");
+
+  button.setAttribute("aria-expanded", isOpen);
+
+  button.setAttribute(
+    "aria-label",
+    isOpen ? "Close navigation menu" : "Open navigation menu"
+  );
+
+}
+
+</script>
