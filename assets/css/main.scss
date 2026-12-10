@@ -1,13 +1,14 @@
 ---
-# Only the main Sass file needs front matter (the dashes are enough)
+Only the main Sass file needs front matter (the dashes are enough)
 ---
 
-/* @import "variables";
-@import "base";
-@import "layout"; */
+/* Existing theme */
 @import "minima";
 
-/* Global Styles */
+/* ========================================
+   GLOBAL STYLES
+======================================== */
+
 :root {
   --primary-color: #3498db;
   --secondary-color: #2c3e50;
@@ -17,22 +18,34 @@
   --dark-bg: #343a40;
 }
 
+* {
+  box-sizing: border-box;
+}
+
 body {
   font-family: 'Open Sans', sans-serif;
-  line-height: 1.6;
+  line-height: 1.7;
   color: var(--text-color);
   background-color: var(--light-bg);
   margin: 0;
   padding: 0;
 }
 
+/* ========================================
+   MAIN WEBSITE CONTAINER
+======================================== */
+
 .container {
-  max-width: 1200px;
+  width: 100%;
+  max-width: 1050px;
   margin: 0 auto;
-  padding: 0 20px;
+  padding: 0 30px;
 }
 
-/* Header Styles */
+/* ========================================
+   HEADER
+======================================== */
+
 .site-header {
   background-color: var(--secondary-color);
   padding: 20px 0;
@@ -48,22 +61,23 @@ body {
 
 .site-nav {
   margin-top: 20px;
-  
+
   ul {
     list-style: none;
     padding: 0;
     margin: 0;
     display: flex;
-    
+    flex-wrap: wrap;
+
     li {
       margin-right: 20px;
-      
+
       a {
         color: white;
         text-decoration: none;
         font-weight: 600;
         transition: all 0.3s ease;
-        
+
         &:hover {
           color: var(--primary-color);
         }
@@ -72,12 +86,41 @@ body {
   }
 }
 
-/* Main Content Styles */
+/* ========================================
+   MAIN CONTENT
+======================================== */
+
 .main-content {
-  padding: 40px 0;
+  padding: 45px 0;
+  width: 100%;
+  min-width: 0;
 }
 
-/* Footer Styles */
+/* Comfortable paragraph width */
+
+.main-content p {
+  line-height: 1.8;
+}
+
+/* Headings */
+
+.main-content h1,
+.main-content h2,
+.main-content h3 {
+  line-height: 1.35;
+}
+
+/* Images */
+
+.main-content img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ========================================
+   FOOTER
+======================================== */
+
 .site-footer {
   background-color: var(--dark-bg);
   color: white;
@@ -85,7 +128,10 @@ body {
   text-align: center;
 }
 
-/* Page Styles */
+/* ========================================
+   PAGE STYLES
+======================================== */
+
 .page-header {
   margin-bottom: 30px;
   border-bottom: 2px solid var(--primary-color);
@@ -97,32 +143,35 @@ body {
   color: var(--secondary-color);
 }
 
-/* Gallery Page */
+/* ========================================
+   GALLERY
+======================================== */
+
 .gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-  grid-gap: 20px;
-  
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+  gap: 24px;
+
   .gallery-item {
     background: white;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
     border-radius: 5px;
     overflow: hidden;
     transition: transform 0.3s ease;
-    
+
     &:hover {
       transform: translateY(-5px);
     }
-    
+
     img {
       width: 100%;
       height: 200px;
       object-fit: cover;
     }
-    
+
     .gallery-caption {
       padding: 15px;
-      
+
       h3 {
         margin-top: 0;
         color: var(--secondary-color);
@@ -131,20 +180,23 @@ body {
   }
 }
 
-/* Video Page */
+/* ========================================
+   VIDEO PAGE
+======================================== */
+
 .video-container {
   margin-bottom: 30px;
-  
+
   h3 {
     color: var(--secondary-color);
   }
-  
+
   .video-wrapper {
     position: relative;
-    padding-bottom: 56.25%; /* 16:9 aspect ratio */
+    padding-bottom: 56.25%;
     height: 0;
     overflow: hidden;
-    
+
     iframe {
       position: absolute;
       top: 0;
@@ -155,78 +207,85 @@ body {
   }
 }
 
-/* Blog Page */
+/* ========================================
+   BLOG PAGE
+======================================== */
+
 .post-list {
   list-style: none;
   padding: 0;
-  
+
   .post-item {
     margin-bottom: 30px;
     padding-bottom: 20px;
     border-bottom: 1px solid #eee;
-    
+
     .post-title {
       font-size: 1.5rem;
       margin: 0 0 10px 0;
-      
+
       a {
         color: var(--secondary-color);
         text-decoration: none;
-        
+
         &:hover {
           color: var(--primary-color);
         }
       }
     }
-    
+
     .post-meta {
       color: #777;
       font-size: 0.9rem;
       margin-bottom: 15px;
     }
-    
+
     .post-excerpt {
       margin-bottom: 15px;
     }
   }
 }
 
-/* Post Page */
+/* ========================================
+   INDIVIDUAL BLOG POSTS
+======================================== */
+
 .post {
   .post-header {
     margin-bottom: 30px;
   }
-  
+
   .post-title {
     font-size: 2.5rem;
     color: var(--secondary-color);
   }
-  
+
   .post-meta {
     color: #777;
     font-size: 0.9rem;
   }
-  
+
   .post-content {
     margin-bottom: 30px;
-    
+
     img {
       max-width: 100%;
       height: auto;
     }
   }
-  
+
   .post-navigation {
     display: flex;
     justify-content: space-between;
+    gap: 20px;
     margin-top: 40px;
     padding-top: 20px;
     border-top: 1px solid #eee;
-    
+
     a {
       color: var(--primary-color);
       text-decoration: none;
-      
+
       &:hover {
         text-decoration: underline;
       }
@@ -234,18 +293,84 @@ body {
   }
 }
 
-/* Responsive Styles */
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+/* Tablets */
+
+@media (max-width: 900px) {
+
+  .container {
+    padding: 0 24px;
+  }
+
+  .main-content {
+    padding: 35px 0;
+  }
+
+}
+
+/* Mobile phones */
+
 @media (max-width: 768px) {
+
+  .container {
+    padding: 0 18px;
+  }
+
+  .site-title {
+    font-size: 1.6rem;
+  }
+
   .site-nav ul {
     flex-direction: column;
-    
+
     li {
       margin-right: 0;
       margin-bottom: 10px;
     }
   }
-  
-  .gallery {
-    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+
+  .main-content {
+    padding: 25px 0;
   }
+
+  .page-title,
+  .post .post-title {
+    font-size: 2rem;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .post .post-navigation {
+    flex-direction: column;
+  }
+
+}
+
+/* Small mobile phones */
+
+@media (max-width: 480px) {
+
+  .container {
+    padding: 0 15px;
+  }
+
+  .site-title {
+    font-size: 1.4rem;
+  }
+
+  .main-content {
+    padding: 20px 0;
+  }
+
+  .page-title,
+  .post .post-title {
+    font-size: 1.8rem;
+  }
+
 }
