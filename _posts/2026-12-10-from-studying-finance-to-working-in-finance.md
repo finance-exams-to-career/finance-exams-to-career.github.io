@@ -9,6 +9,15 @@ categories:
 description: "A personal reflection on moving from studying financial concepts to applying them in FP&A, understanding business performance and developing commercial awareness."
 ---
 
+<div style="max-width: 760px; margin: 20px auto 35px; text-align: center;">
+  <img
+    src="{{ '/assets/images/studying-to-fpa.png' | relative_url }}"
+    alt="Hand-drawn illustration showing the transition from studying finance to practical financial analysis"
+    style="width: 100%; height: auto; border-radius: 8px;"
+    loading="lazy"
+  >
+</div>
+
 *The transition from learning financial concepts to applying them in real organisations, and what I've learned about Financial Planning & Analysis along the way.*
 
 When studying for professional accounting qualifications, we learn concepts such as costing, budgeting, variance analysis and management reporting. We practise applying these concepts to scenarios, interpreting information and arriving at conclusions.
@@ -219,7 +228,7 @@ You still need to understand where the data comes from, how it has been processe
 
 **Good analytical tools are valuable, but they cannot replace an understanding of the underlying data.**
 
-**Communication is equally important**.
+**Communication is equally important.**
 
 An FP&A professional might spend considerable time analysing information, but the findings need to be communicated in a way that others can understand.
 
@@ -233,7 +242,7 @@ Financial results don't exist independently of business operations.
 
 Understanding how an organisation generates revenue, incurs costs, serves customers and manages resources is essential to interpreting its performance.
 
-**Professional judgement also becomes increasingly important**.
+**Professional judgement also becomes increasingly important.**
 
 Forecasts depend on assumptions. Data can be incomplete. Stakeholders may have different expectations about future performance.
 
