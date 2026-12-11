@@ -9,14 +9,43 @@ categories:
 description: "A personal reflection on moving from studying financial concepts to applying them in FP&A, understanding business performance and developing commercial awareness."
 ---
 
-<div style="max-width: 760px; margin: 20px auto 35px; text-align: center;">
+<div class="blog-illustration">
   <img
     src="{{ '/assets/images/studying-to-fpa.png' | relative_url }}?v=2"
     alt="Hand-drawn illustration showing the transition from studying finance to practical financial analysis"
-    style="width: 100%; height: auto; border-radius: 8px;"
     loading="lazy"
   >
 </div>
+
+<style>
+/* ========================================
+   BLOG ILLUSTRATION
+======================================== */
+
+.blog-illustration {
+  max-width: 500px;
+  margin: 25px auto 40px;
+  text-align: center;
+}
+
+.blog-illustration img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 768px) {
+  .blog-illustration {
+    max-width: 100%;
+    margin: 20px auto 30px;
+  }
+}
+</style>
 
 *The transition from learning financial concepts to applying them in real organisations, and what I've learned about Financial Planning & Analysis along the way.*
 
