@@ -11,7 +11,7 @@ description: "A personal reflection on moving from studying financial concepts t
 
 <div style="max-width: 760px; margin: 20px auto 35px; text-align: center;">
   <img
-    src="{{ '/assets/images/studying-to-fpa.png' | relative_url }}"
+    src="{{ '/assets/images/studying-to-fpa.png' | relative_url }}?v=2"
     alt="Hand-drawn illustration showing the transition from studying finance to practical financial analysis"
     style="width: 100%; height: auto; border-radius: 8px;"
     loading="lazy"
